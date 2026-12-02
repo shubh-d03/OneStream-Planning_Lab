@@ -9,6 +9,10 @@ export const staticRoutes = {
   troubleshooting: 'Troubleshooting',
   settings: 'Settings',
   progress: 'Learning progress',
+<<<<<<< HEAD
+=======
+  components: 'Component preview',
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 };
 
 export function readRoute(hash) {

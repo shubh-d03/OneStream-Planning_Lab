@@ -18,7 +18,11 @@ const types = new Map(Object.entries({
 }));
 const port = Number(process.argv[2] ?? 8000);
 const host = '127.0.0.1';
+<<<<<<< HEAD
 const allowed = /^(?:index\.html|sw\.js|(?:styles|src|content|assets|resources|guides)\/[a-z0-9][a-z0-9./_-]*)$/i;
+=======
+const allowed = /^(?:index\.html|sw\.js|(?:styles|src|content|assets|resources)\/[a-z0-9][a-z0-9./_-]*)$/i;
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Provide a port from 1 to 65535.');
 
 function reply(response, code, text) {
@@ -60,6 +64,7 @@ const server = createServer(async (request, response) => {
     stream.pipe(response);
   }
 });
+<<<<<<< HEAD
 server.on('error', error => {
   const message = error.code === 'EADDRINUSE'
     ? 'Port ' + port + ' is already in use. Close the other server or run node scripts/serve.mjs 8080.'
@@ -68,3 +73,6 @@ server.on('error', error => {
   process.exitCode = 1;
 });
 server.listen(port, host, () => console.log('Open the lab at http://' + host + ':' + port + '/'));
+=======
+server.listen(port, host, () => console.log('Local lab: http://' + host + ':' + port + '/'));
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398

@@ -6,11 +6,19 @@ import { capstoneStatus } from '../progress/capstone.js';
 import { href } from '../routes.js';
 import { button, el, icon } from './dom.js';
 import {
+<<<<<<< HEAD
   accordion, badgeIcon, checklist, completionSummary, logo, pageTitle, panel, pill,
+=======
+  accordion, badgeIcon, callout, checklist, codeBlock, completionSummary, logo, pageTitle, panel, pill,
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   printBrand, progressBar, resourceCard,
 } from './components.js';
 
 export function chapterStatus(item, state) {
+<<<<<<< HEAD
+=======
+  if (!item.available) return ['Planned', ''];
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   if (state.completed[item.id]) return ['Completed', 'complete'];
   const lesson = lessons.get(item.id);
   const work = [lesson.exercise, lesson.challenge].filter(Boolean).some(exercise =>
@@ -105,8 +113,16 @@ export function chapterList(entries, state) {
 
 export function modulePage(module, store) {
   const review = moduleReviews.get(module.id);
+<<<<<<< HEAD
   const header = pageTitle(module.title, review.outcome, 'Module ' + module.week + ' · Week ' + module.week);
   const days = chapterList(module.chapters, store.state);
+=======
+  const header = pageTitle(module.title, review?.outcome ?? module.summary, 'Module ' + module.week + ' · Week ' + module.week);
+  const days = chapterList(module.chapters, store.state);
+  if (!review) {
+    return [header, days, panel('Module review', el('p', {}, 'The module review will be added with the complete module. Use the chapter list to see the planned sequence.'))];
+  }
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   const meter = progressBar('Module completion checklist', 0, review.items.length);
   const status = el('p', { class: 'small muted', role: 'status' });
   const chapterCount = module.chapters.length;
@@ -180,10 +196,42 @@ export function supplementalPage(type, store) {
         }))),
         completed > 0 && panel('Completed chapters', chapterList(chapters.filter(item => state.completed[item.id]), state))];
     }
+<<<<<<< HEAD
+=======
+    case 'components':
+      return componentPreview();
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
     default:
       return [pageTitle('Page unavailable', 'This address does not match a page in the learning lab.'),
         button('Return to dashboard', { href: href('dashboard'), primary: true, iconName: 'home' })];
   }
 }
 
+<<<<<<< HEAD
+=======
+function componentPreview() {
+  return [pageTitle('Component preview', 'Use these live examples to verify shared controls and compare their appearance in both themes.'),
+    panel('Learning components', linkList([
+      ['Chapter header, objectives and prerequisites', 'chapter/d01', 'book'],
+      ['Key concept, business example, technical disclosure and enlarged diagram', 'chapter/d01?section=learn', 'layers'],
+      ['Simulation and hint', 'chapter/d01?section=explore', 'spark'],
+      ['Exercise, configuration table, step checklist, warning and troubleshooting', 'chapter/d04?section=implement', 'target'],
+      ['Interactive hierarchy and classification', 'chapter/d04?section=explore', 'layers'],
+      ['Monthly financial grid', 'chapter/d12?section=explore', 'grid'],
+      ['Knowledge check', 'chapter/d01?section=knowledge', 'quiz'],
+      ['Completion summary and adjacent navigation', 'chapter/d01?section=complete', 'checkCircle'],
+      ['Downloadable resource card', 'resources', 'download'],
+    ])),
+    panel('Controls and states',
+      el('div', { class: 'toolbar' }, pill('Planned'), pill('Not started', 'available'), pill('In progress', 'in-progress'), pill('Completed', 'complete')),
+      progressBar('Example progress', 45),
+      codeBlock('Copy control', 'FinancePlan / NovaUSA / Budget / 2027M7'),
+      callout('Warning', 'Verify the training sandbox before opening a practical exercise.', 'warning'),
+      callout('Expected result', '$60,000.00 in the worked July budget example.', 'success'),
+      el('a', { class: 'card card-link list-item', href: href('chapter/d01') },
+        badgeIcon('search'), el('span', { class: 'list-title' }, el('strong', {}, lessons.get('d01').title),
+          el('small', {}, 'Example search result · Day 1')), pill('Chapter')))];
+}
+
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 export { printBrand };

@@ -3,7 +3,11 @@
 | ID | Asset | Provenance and status | Use |
 | --- | --- | --- | --- |
 | BRAND-01 | [bisp-logo.png](assets/brand/bisp-logo.png), 1057 × 531, SHA-256 `C65B5B300221C1C228C1BFCCBE2A5C5F08146567832E3E841F805F3CC0497EAD` | Bundled unchanged from `D:/Shaan/BISP/BISP_Projects/Production & Sales Planning/public/brand/bisp-logo.png`. Byte-identical to the logo in the nearby PSP_New project. The pasted brief attachment provided text. The existing brand mark visually matches [BISP's published training material](https://www.bisptrainings.com/pdf/pdf_docs/WorkforcePlanning-20200219103109.pdf#page=13). Exact provenance of the brief's referenced upload is unconfirmed. | Sidebar, landing, completion and print. Use the intrinsic ratio and a light background. |
+<<<<<<< HEAD
 | VIS-01 | [Cube data unit](assets/illustrations/data-unit.svg), D03 | Delivered conceptual diagram of architecture and processing scope. | Learn and print. |
+=======
+| VIS-01 | [Cube data unit](assets/illustrations/data-unit.svg), D03 | Delivered conceptual diagram of architecture and processing scope. D08 visuals are planned. | Learn and print. |
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 | VIS-02 | [Shared hierarchy](assets/illustrations/shared-hierarchy.svg), D05 | Delivered original diagram of overlapping product branches. | Learn and print. |
 | VIS-04 | [Nova planning cycle](assets/illustrations/planning-cycle.svg), D01 | Delivered original conceptual illustration with a readable mobile flow and enlargement. | Learn and print. |
 | VIS-05 | [Dimension intersection](assets/illustrations/dimensions-intersection.svg), D04 | Delivered original conceptual visualization, with a mobile reading equivalent and enlargement. | Learn and print. |
@@ -36,5 +40,8 @@
 | RES-13 | [Technical quick reference](resources/technical-reference.txt) and [resource catalog](content/resources.js) | Original quick-reference notes, use labels and per-day download assignments. The catalog includes each bundled download with its module, file type and purpose. | Chapter downloads and offline library. |
 
 Ship only assets with clear use rights. Record captions, accessible equivalents and relevant day IDs with the finished visuals. Vendor reference material is linked from the source register.
+<<<<<<< HEAD
 
 The v1.0 package references all 31 bundled conceptual illustrations, the two fonts and their licenses, and the original BISP logo. Release checks compare the logo hash with BRAND-01. The supplied attachments available during packaging contained text. No separate original-logo upload was available for comparison.
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398

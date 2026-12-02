@@ -18,7 +18,11 @@ Use the bundled Inter variable font for interface and reading text and JetBrains
 | `--success` / `--warning` / `--error` | `#14733A` / `#98500B` / `#B91C1C` | `#8EE6A8` / `#FFD38B` / `#FFACAC` | Text and borders with matching tinted surfaces. |
 | `--border` / `--control-border` | `#E2E8F0` / `#75849B` | `#34455D` / `#879BB8` | Separators and essential control boundaries. |
 
+<<<<<<< HEAD
 Use 8 px as the spacing unit, 4 px for tight spacing, and 8, 12 and 16 px corner radii. The [stylesheet](styles/app.css) defines both palettes and tint values. Review shared controls on their course pages using [the browser audit](scripts/audit-browser.mjs).
+=======
+Use 8 px as the spacing unit, 4 px for tight spacing, and 8, 12 and 16 px corner radii. The [stylesheet](styles/app.css) defines both palettes and tint values. The direct `#/components` route remains available for internal checks of shared patterns.
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 
 ## Layout and interaction
 

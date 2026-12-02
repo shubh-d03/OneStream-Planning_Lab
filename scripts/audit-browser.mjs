@@ -2,7 +2,10 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
+<<<<<<< HEAD
 import { pathToFileURL } from 'node:url';
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 import { chapters, modules } from '../content/curriculum.js';
 import { exerciseItems, lessons } from '../content/lessons.js';
 import { moduleReviews } from '../content/module-reviews.js';
@@ -16,7 +19,11 @@ const browser = await chromium.launch({ executablePath: process.env.LAB_CHROME, 
 const origin = new URL(process.env.LAB_URL ?? 'http://127.0.0.1:8000/').href;
 const evidencePath = name => process.env.LAB_QA_OUTPUT && join(process.env.LAB_QA_OUTPUT, name);
 const widths = [1440, 1024, 768, 600, 390, 320];
+<<<<<<< HEAD
 const pages = ['dashboard', 'start', 'capstone', 'resources', 'glossary', 'troubleshooting', 'settings', 'progress',
+=======
+const pages = ['dashboard', 'start', 'capstone', 'resources', 'glossary', 'troubleshooting', 'settings', 'progress', 'components',
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   ...modules.map(({ id }) => 'module/' + id), ...chapters.map(({ id }) => 'chapter/' + id)];
 const state = page => page.evaluate(() => JSON.parse(localStorage.getItem('bisp.onestreamLab.progress')).state);
 try {
@@ -30,15 +37,20 @@ try {
   const routes = new Set();
   page.on('pageerror', error => errors.push(error.message));
   page.on('response', response => { if (response.status() >= 400) errors.push(response.status() + ' ' + response.url()); });
+<<<<<<< HEAD
   page.on('request', request => {
     const url = request.url();
     if (!url.startsWith(origin) && !url.startsWith('blob:') && !url.startsWith('file:')) external.add(url);
   });
+=======
+  page.on('request', request => { if (!request.url().startsWith(origin) && !request.url().startsWith('blob:')) external.add(request.url()); });
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   async function go(route) {
     await page.goto(origin + '#/' + route);
     await main.locator('h1').waitFor();
     await page.waitForFunction(hash => location.hash === hash, '#/' + route);
     if (!route.includes('?')) await page.waitForFunction(hash =>
+<<<<<<< HEAD
       document.querySelector('a[aria-current=page]')?.hash === hash || hash === '#/progress' ||
       Array.from(document.querySelectorAll('a[aria-current=page]')).some(a => a.hash === hash), '#/' + route);
   }
@@ -70,6 +82,12 @@ try {
     console.log('Release: original branding, four guide pages and direct-file launch help');
     await go('dashboard');
   }
+=======
+      document.querySelector('a[aria-current=page]')?.hash === hash || ['#/components', '#/progress'].includes(hash) ||
+      Array.from(document.querySelectorAll('a[aria-current=page]')).some(a => a.hash === hash), '#/' + route);
+  }
+  await go('dashboard');
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   const timing = await page.evaluate(() => {
     const navigation = performance.getEntriesByType('navigation')[0];
     const resources = performance.getEntriesByType('resource');
@@ -373,12 +391,15 @@ try {
     const offline = journey.waitForEvent('download');
     await m.getByRole('link', {name:/Nova training datasets workbook/}).click();
     assert.deepEqual(await readFile(await (await offline).path()), await readFile('resources/nova-planning-workbook.xlsx'));
+<<<<<<< HEAD
     if (process.env.LAB_PACKAGE_DIR) {
       await journey.goto(new URL('guides/learner.html', origin).href);
       await journey.getByRole('heading', {level:1,name:'Learner guide'}).waitFor();
       await journey.getByRole('link', {name:'Open Start Here'}).click();
       await m.getByRole('heading', {level:1,name:'Start Here',exact:true}).waitFor();
     }
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
     console.log('I–J: Keyboard navigation in split view, chart on narrow mobile, lesson print and offline workbook');
   }
 } finally {

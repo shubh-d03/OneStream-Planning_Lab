@@ -8,11 +8,16 @@
   <title>OneStream Fundamentals &amp; Financial Planning Lab</title>
   <link rel="icon" href="./assets/brand/bisp-logo.png" type="image/png">
   <link rel="stylesheet" href="./styles/app.css">
+<<<<<<< HEAD
+=======
+  <script type="module" src="./src/app.js"></script>
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div id="app"></div>
   <noscript><p class="launch-message">Enable JavaScript to use this interactive learning lab.</p></noscript>
+<<<<<<< HEAD
   <main id="launch-message" class="launch-message stack" hidden>
     <h1>Launch the OneStream lab</h1>
     <p>Use the local launcher or open the hosted HTTPS address to start the interactive lab.</p>
@@ -26,5 +31,9 @@
       await import('./src/app.js');
     }
   </script>
+=======
+  <p id="launch-message" class="launch-message" hidden>Open this lab through a local HTTP server or static HTTPS hosting. The README includes the local launch command.</p>
+  <script>if (location.protocol === 'file:') document.getElementById('launch-message').hidden = false;</script>
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 </body>
 </html>

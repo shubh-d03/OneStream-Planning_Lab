@@ -1,5 +1,6 @@
 # Quality assurance log
 
+<<<<<<< HEAD
 ## Phase 12 · 2026-12-02 · Release v1.0
 
 ### Release scope and consistency
@@ -24,6 +25,8 @@ The final archive contains 151 files and is 618,400 bytes. The extracted files m
 
 Accept v1.0 for distribution as a browser training and rehearsal lab. The instructor verifies the installed OneStream platform and Add-In, prepared Nova objects and permissions, native metadata extract, January parser and replacement footprint, write scope, independent readbacks and recovery before live exercises. Approved Nova screenshots, screen-reader coverage across browsers and physical-device testing remain open.
 
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 ## Phase 11 · 2026-12-02
 
 ### Approach and acceptance

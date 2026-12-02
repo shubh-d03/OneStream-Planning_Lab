@@ -124,6 +124,7 @@ The course and capstone are ready for local training rehearsal and instructor ac
 | Functional and visual | 29 automated tests and Chrome journeys A–J passed. The route sweep covered 45 routes and six widths. Verified print, offline, downloads and keyboard interactions. Screen-reader and physical-device coverage remain open. |
 | Financial | Canonical results and edge cases matched independent calculations. Verified baseline and restored statements, capstone probe and variance, exchange rates and forecast cutovers. |
 | Release decision | Ready for HTML lab rehearsal and instructor review. Live OneStream execution and approved Nova screenshots require the confirmed training environment and instructor evidence. Final packaging was outside Phase 11. See [QA_LOG.md](QA_LOG.md). |
+<<<<<<< HEAD
 
 ## Phase 12 release · 2026-12-02
 
@@ -134,3 +135,5 @@ The course and capstone are ready for local training rehearsal and instructor ac
 | Course | Six modules, thirty chapters, six reviews, 150 chapter questions, a six-milestone capstone and 29 training downloads. Version 1 learner progress remains compatible. |
 | Verification | All 31 tests passed with the ZIP-extracted folder. Browser QA passed all ten learner journeys, 44 routes at six widths, branded launch, downloads, offline, print and documented file fallback. The Windows launcher was verified on the existing loopback origin. |
 | Release decision | Accepted for browser distribution and instructor review. Before live delivery, obtain sandbox and Add-In verification, correct roles and starting copies, tested native metadata and parser scope, independent readbacks and a proven recovery path. Approved Nova screenshots are pending. The retained BISP logo matches the project baseline. A separate logo upload was unavailable. |
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398

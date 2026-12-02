@@ -4,7 +4,11 @@ import { glossary, troubleshootingCases } from '../../content/reference.js';
 import { resourceDownload } from './library.js';
 import { lessons, exerciseItems } from '../../content/lessons.js';
 import { href } from '../routes.js';
+<<<<<<< HEAD
 import { recordAssessment } from '../progress/store.js';
+=======
+import { revenueSimulation } from '../simulations/revenue.js';
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 import { dimensionSimulation } from '../simulations/dimensions.js';
 import { cubeViewSimulation } from '../simulations/cube-view.js';
 import { planningSimulation, navigationSimulation, intersectionSimulation, sharedHierarchySimulation } from '../simulations/fundamentals.js';
@@ -26,11 +30,19 @@ import {
 import { button, el } from './dom.js';
 import {
   accordion, adjacentNavigation, callout, chapterHeader, checklist, codeBlock, completionSummary,
+<<<<<<< HEAD
   dataTable, diagram, exercise, knowledgeCheck, objectivePanel, panel, progressBar,
 } from './components.js';
 
 const simulations = {
   dimensions: dimensionSimulation, 'cube-view': cubeViewSimulation,
+=======
+  dataTable, diagram, exercise, knowledgeCheck, objectivePanel, pageTitle, panel, progressBar,
+} from './components.js';
+
+const simulations = {
+  revenue: revenueSimulation, dimensions: dimensionSimulation, 'cube-view': cubeViewSimulation,
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   planning: planningSimulation, navigation: navigationSimulation, intersection: intersectionSimulation,
   'shared-hierarchy': sharedHierarchySimulation,
   'metadata-batch': metadataBatchSimulation, 'scenario-timeline': scenarioTimelineSimulation, 'cube-extension': cubeExtensionSimulation,
@@ -45,6 +57,16 @@ const simulations = {
   'capstone-rehearsal': capstoneRehearsal, 'troubleshooting-lab': troubleshootingLab,
 };
 const pacingLabels = ['Introduction and objectives', 'Concept explanation', 'Visual demonstration', 'Guided exercise', 'Independent practice', 'Knowledge check and recap'];
+<<<<<<< HEAD
+=======
+const day01Visual = {
+  title: 'Nova’s planning cycle',
+  source: './assets/illustrations/planning-cycle.svg',
+  description: 'Sales assumptions supply units and price. The monthly plan computes revenue. Finance verifies the result in its reporting context.',
+  caption: 'Conceptual diagram of Nova’s revenue planning cycle.',
+  steps: ['Sales supplies units and price.', 'The monthly plan computes revenue.', 'Finance verifies the reporting context.'],
+};
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 
 function toc(items, onSection) {
   return el('nav', { 'aria-label': 'Chapter sections' },
@@ -60,6 +82,14 @@ export function chapterPage(route, store, onSection, subscriptions) {
     before ? { title: before.title, href: href('chapter/' + before.id) } : { title: 'Start Here', href: href('start') },
     after && { title: after.title, href: href('chapter/' + after.id) });
   const chapter = lessons.get(item.id);
+<<<<<<< HEAD
+=======
+  if (!chapter) {
+    return [pageTitle(item.title, 'This chapter is planned for a later release.', 'Day ' + item.day + ' · Module ' + route.module.week),
+      panel('Planned practice', el('p', {}, item.practice), button('View module', { href: href('module/' + item.moduleId) })),
+      adjacent];
+  }
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 
   const required = [chapter.exercise, chapter.challenge].filter(record => record && !record.optional);
   const total = required.reduce((sum, record) => sum + exerciseItems(record).length, 0);
@@ -148,13 +178,21 @@ export function chapterPage(route, store, onSection, subscriptions) {
       panel('Nova business example', el('p', {}, chapter.businessContext)),
       chapter.learn?.map(block => panel(block.title, block.text && el('p', {}, block.text),
         block.rows && dataTable(block.title, block.columns, block.rows))),
+<<<<<<< HEAD
       diagram(chapter.visual),
+=======
+      diagram(chapter.visual ?? day01Visual),
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
       chapter.additionalVisuals?.map(visual => diagram(visual)),
       terms.length ? accordion('Glossary for this chapter', el('ul', { class: 'link-list library-links' },
         terms.map(item => el('li', {}, el('a', { href: href('glossary', item.id) }, item.title))))) : null,
       accordion('Technical explanation', el('p', {}, chapter.technical),
         codeBlock('Example reporting context', chapter.context ?? 'FinancePlan / NovaUSA / Budget / 2027M7 / ProductA'))),
+<<<<<<< HEAD
     section('explore', 'Explore', simulations[chapter.simulation](),
+=======
+    section('explore', 'Explore', simulations[chapter.simulation ?? 'revenue'](),
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
       accordion('Hint', el('p', {}, chapter.hint ?? 'Hold price at $50 and increase units by 100. Revenue should increase by $5,000.'))),
     section('implement', 'Implement', guide, practice(chapter.exercise),
       relatedIssues.length ? accordion('Related troubleshooting', el('ul', { class: 'link-list' },
@@ -165,7 +203,16 @@ export function chapterPage(route, store, onSection, subscriptions) {
         : practice(chapter.challenge),
       chapter.extension && accordion('Optional extension', el('p', {}, chapter.extension))),
     section('knowledge', '', el('p', { class: 'print-only' }, 'Use the interactive chapter to answer and review the knowledge check.'),
+<<<<<<< HEAD
       knowledgeCheck(chapter.assessment, score => recordAssessment(store, chapter.assessment.id, score))),
+=======
+      knowledgeCheck(chapter.assessment, score => store.update(state => {
+        const old = state.assessments[chapter.assessment.id] ?? { attempts: 0, bestScore: 0 };
+        state.assessments[chapter.assessment.id] = {
+          attempts: Math.min(old.attempts + 1, Number.MAX_SAFE_INTEGER), bestScore: Math.max(old.bestScore, score),
+        };
+      }))),
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
     section('complete', '',
       completionSummary('Chapter summary', chapter.summary, el('p', {}, chapter.next),
         chapter.followUp && button(chapter.followUp.label, { href: href(chapter.followUp.path), iconName: 'quiz' }),

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 const release = 'bisp-onestream-lab-v27';
 const files = [
   'index.html',
@@ -5,6 +6,11 @@ const files = [
   'guides/learner.html',
   'guides/instructor.html',
   'guides/compatibility.html',
+=======
+const release = 'bisp-onestream-lab-v26';
+const files = [
+  'index.html',
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   'styles/app.css',
   'content/course-settings.js',
   'content/capstone.js',

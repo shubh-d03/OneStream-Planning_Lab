@@ -55,7 +55,10 @@ Bundle Inter and JetBrains Mono with their licenses, all runtime assets and the 
 - **Phase 08** completes the 30 chapters, adds the representative course assessment and provides a capstone entry point at `#/capstone`.
 - **Phase 09** extends the stable route with the six required milestones, learner evidence, optional extension, expandable reference solution, 100-point instructor rubric and printable BISP Trainings completion record.
 - **Phase 10** provides the downloadable resource catalog, per-chapter links, glossary and troubleshooting centre, contextual local-search previews and the full learner progress controls. Files that can be used in a live import must name the verified configuration and authorised scope.
+<<<<<<< HEAD
 - **Phase 12** distributes the v1.0 browser lab with the allowlisted offline assets, four standalone release guides and the loopback launcher. Keep source governance and QA evidence with the project. Verify the ZIP by extracting it and launching its own server.
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 - **Subsequent phases** add instructional modules in batches, fixture exports, reference material and capstone assessment. Check each day against the published syllabus, source scope and numeric model. Extend the two reference lessons in place.
 - **Browser acceptance** covers keyboard and focus, narrow and wide layouts, navigation and refresh, search, quizzes, notes, checklists, progress import/export, print, resource downloads and warm offline use.
 - **OneStream acceptance** requires instructor evidence from the confirmed sandbox for navigation, metadata, write scope, workflow, calculation, reconciliation, recovery and Add-In operations. This gate applies to release of executable instructions.

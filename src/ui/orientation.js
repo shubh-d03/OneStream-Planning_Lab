@@ -34,7 +34,10 @@ export function startPage(store) {
       el('p', {}, 'Nova is a fictional manufacturer with entities in the United States, India and Europe. The training application is NovaPlanning and its reporting cube is FinancePlan. Each lesson applies a practical task to the same company, planning year and named objects. Start with local currency when reconciling the example results.')),
     panel('Version and environment',
       dataTable('Training environment configuration', ['Setting', 'Current value'], [
+<<<<<<< HEAD
         ['Portal release', 'v' + course.version],
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
         ['Documentation reference edition', environment.referenceEdition],
         ['Approved sandbox label', environment.sandboxLabel ?? unconfirmed],
         ['OneStream platform version', environment.platformVersion ?? unconfirmed],
@@ -58,9 +61,12 @@ export function startPage(store) {
       el('p', {}, 'The lab saves checked steps, best scores, bookmarks and notes in the current browser. After reopening the same address, resume from the dashboard or use the side navigation. Export a JSON backup in Settings before changing browsers or site addresses.'),
       el('p', {}, 'If an exercise is interrupted, record the last verified step and the exact member, view and selection you used. Reopen the same exercise and verify the live state before continuing. Use the documented restore or ask the instructor to reset the assigned copy.'),
       callout('How verification works', 'The portal records self-reported exercise completion. Your instructor independently verifies any work performed in OneStream.'),
+<<<<<<< HEAD
       el('p', {}, el('a', { href: './guides/learner.html' }, 'Learner guide'), ' · ',
         el('a', { href: './guides/instructor.html' }, 'Instructor guide'), ' · ',
         el('a', { href: './guides/compatibility.html' }, 'Technical compatibility')),
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
       accordion('Use the portal alongside OneStream',
         el('p', {}, 'Keep the lab and the approved client side by side. Collapse the left navigation for more reading space and use On this page to jump to the exercise. Use the printable chapter or readiness sheet for a small display.')),
       el('div', { class: 'toolbar no-print' }, button('Progress settings', { href: href('settings'), iconName: 'settings' }))),

@@ -3,7 +3,10 @@ import {
   architecture, capstoneAssessment, capstoneModes, capstoneTitle, clientRequirements, files, milestones, prerequisites, rubric, validation,
 } from '../../content/capstone.js';
 import { capstoneStatus, evidenceLimit, reviewerLimit, rubricMaximum, suggestedScore, validCapstoneReview } from '../progress/capstone.js';
+<<<<<<< HEAD
 import { recordAssessment } from '../progress/store.js';
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 import { href } from '../routes.js';
 import { accordion, callout, checklist, dataTable, diagram, knowledgeCheck, logo, pageTitle, panel, progressBar, selectField } from './components.js';
 import { button, el } from './dom.js';
@@ -167,7 +170,16 @@ export function capstonePage(store, subscriptions) {
   const reviewer = rubricPanel(store);
   const submitted = submissionSummary(store);
   const assessStatus = el('p', { class: 'small muted', role: 'status' });
+<<<<<<< HEAD
   const check = knowledgeCheck(capstoneAssessment, score => recordAssessment(store, capstoneAssessment.id, score));
+=======
+  const check = knowledgeCheck(capstoneAssessment, score => store.update(state => {
+    const previous = state.assessments[capstoneAssessment.id] ?? { bestScore: 0, attempts: 0 };
+    state.assessments[capstoneAssessment.id] = {
+      attempts: Math.min(previous.attempts + 1, Number.MAX_SAFE_INTEGER), bestScore: Math.max(previous.bestScore, score),
+    };
+  }));
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
   function update() {
     const status = capstoneStatus(store.state);
     tracker.value = status.completeCount;

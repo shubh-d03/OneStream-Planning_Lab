@@ -57,6 +57,7 @@ export function validateProgress(data) {
   };
 }
 
+<<<<<<< HEAD
 export function recordAssessment(store, id, score) {
   store.update(state => {
     const previous = state.assessments[id] ?? { bestScore: 0, attempts: 0 };
@@ -67,6 +68,8 @@ export function recordAssessment(store, id, score) {
   });
 }
 
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 export function createStore() {
   let state = empty();
   let savedRaw;

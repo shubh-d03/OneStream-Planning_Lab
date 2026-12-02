@@ -1,5 +1,6 @@
 # Changelog
 
+<<<<<<< HEAD
 ## 2026-12-02 · Phase 12 · v1.0
 
 - Prepared the named release folder and ZIP with installation, learner, instructor and technical compatibility guides.
@@ -7,6 +8,8 @@
 - Added a Windows launcher and direct-file launch help. The local server serves the four guides and reports conflicting ports clearly.
 - Verified the extracted archive’s assets and course functions through the supported local launch.
 
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 ## 2026-12-02 · Phase 11
 
 - Audited all 30 chapters against the original syllabus. Added a coverage matrix, structural and financial regression tests and a reusable Chrome journey audit.

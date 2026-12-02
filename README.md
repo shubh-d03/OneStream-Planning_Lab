@@ -2,12 +2,15 @@
 
 A 30-day, 30-hour beginner course by BISP Trainings. The lab is an independent educational resource. Course completion is a BISP learning record and confers no OneStream certification.
 
+<<<<<<< HEAD
 ## Distribution
 
 Release v1.0 is in [dist](dist). Distribute `BISP_OneStream_Fundamentals_Financial_Planning_Lab_v1.0.zip` or its matching folder. The archive contains the lab, local launcher, guides and training files. This source workspace retains the development and QA documents.
 
 Start with [Installation and launch](guides/launch.html), the [learner guide](guides/learner.html), the [instructor guide](guides/instructor.html) or the [compatibility notes](guides/compatibility.html).
 
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 ## Current status
 
 Start Here and all six modules are available. Days 1–30 include practice, chapter assessments, module reviews, completion checklists and offline job aids. Day 30 includes the representative final assessment. The [capstone workspace](http://127.0.0.1:8000/#/capstone) includes six evidence milestones, a separate 100-point instructor rubric and a printable BISP Trainings record. See [project state](PROJECT_STATE.md) and the [QA log](QA_LOG.md).
@@ -20,7 +23,11 @@ With Node.js installed, run the bundled static server from the project directory
 node scripts/serve.mjs
 ```
 
+<<<<<<< HEAD
 Open [the local lab](http://127.0.0.1:8000/) in a modern browser. Windows users can open `START_LAB.cmd` with Node.js installed. If port 8000 is in use, pass a different port, for example `node scripts/serve.mjs 8080`. For static hosting, serve `index.html`, `sw.js`, `assets/`, `content/`, `guides/`, `src/`, `styles/` and `resources/` over HTTPS with their relative paths preserved. The hash-based routes require no server rewrite. Direct `file://` opening displays launch help.
+=======
+Open [the local lab](http://127.0.0.1:8000/) in a modern browser. If port 8000 is in use, pass a different port, for example `node scripts/serve.mjs 8080`. For static hosting, serve `index.html`, `sw.js`, `assets/`, `content/`, `src/`, `styles/` and `resources/` over HTTPS with their relative paths preserved. The hash-based routes require no server rewrite. Direct `file://` launch can prevent modules, service workers and storage from working consistently.
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
 
 ## Usage
 
@@ -53,5 +60,8 @@ Use the [Module 5 checkpoint](resources/forecast-integration-checkpoint.txt) for
 Use the [learner submission checklist](resources/capstone-submission-checklist.txt) to prepare the capstone handover. The workspace saves evidence and the entered review on the same browser origin. Export or restore the complete learner record in Settings. The instructor verifies live tasks, write scope and recovery separately.
 
 See the [Phase 11 coverage matrix](CURRICULUM_COVERAGE.md) for syllabus evidence by day and the [QA log](QA_LOG.md) for browser and calculation results. For a browser retest with Playwright available, run `node scripts/audit-browser.mjs` against the running local server. Set `LAB_PLAYWRIGHT` or `LAB_CHROME` to use an existing installation, and `LAB_URL` to use another launch address. Optional `LAB_QA_OUTPUT` names an existing directory for screenshots and PDFs. The audit uses an isolated browser context.
+<<<<<<< HEAD
 
 Build a fresh distribution with PowerShell using `./scripts/package-release.ps1 -Destination <empty-directory>`. The package uses the service worker allowlist, adds the launch files and includes a ZIP checksum beside the archive. Set `LAB_PACKAGE_DIR` to the ZIP-extracted folder for the file comparison test and browser packaging checks.
+=======
+>>>>>>> e42f550808930411bdb66a4df7dfdffab11c5398
