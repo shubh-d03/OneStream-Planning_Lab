@@ -1,0 +1,24 @@
+BISP Trainings
+OneStream Fundamentals & Financial Planning Lab v1.0
+
+QUICK LAUNCH
+
+1. Extract the whole ZIP into a regular folder.
+2. Install Node.js 22 or later if needed: https://nodejs.org/en/download/
+3. On Windows, open START_LAB.cmd. On any platform, you can open a
+   terminal in this folder and run: node scripts/serve.mjs
+4. Leave that window open. Open http://127.0.0.1:8000/ in your browser
+   and choose Start Here.
+
+The local launch needs no npm installation. Double-clicking index.html
+displays launch help. Use the HTTP address for interactive lessons.
+
+GUIDES
+
+guides/launch.html          Installation, launch and static hosting
+guides/learner.html        Course, exercises, progress and capstone
+guides/instructor.html     Training environment, timing and evidence
+guides/compatibility.html  Versions, technical references and limits
+
+The browser lab supports rehearsal. Instructors verify the installed
+OneStream environment, permissions and recovery before live exercises.

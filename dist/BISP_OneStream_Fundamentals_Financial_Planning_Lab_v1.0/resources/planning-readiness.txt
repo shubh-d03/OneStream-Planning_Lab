@@ -1,0 +1,32 @@
+BISP TRAININGS
+OneStream Fundamentals & Financial Planning Lab
+Planning readiness checklist
+
+[ ] Recognise revenue, expenses, the month and the currency in a simple report.
+[ ] Locate Learn, Explore and Implement and open the lab next to OneStream.
+[ ] Confirm the approved sandbox, platform build, client and assigned role.
+[ ] Confirm the starting checkpoint and the instructor's recovery process.
+[ ] Ask the instructor to demonstrate access or use rehearsal if needed.
+[ ] Record the starting state and whether you performed, observed or rehearsed.
+[ ] Verify the entity, scenario, month, product and currency against the results.
+
+Day 1 practice
+Application: NovaPlanning
+Cube: FinancePlan
+Context: NovaUSA, Budget, 2027M7, ProductA, local USD
+Units: 1,200
+Price per unit: 50.00 USD
+Expected revenue: 60,000.00 USD
+
+Day 4 practice
+Dimension: UD3 / NovaCostCenter
+Assigned training member: CCTrainingReview under AllCostCenters
+Verify the member and its opening description before editing in the disposable copy.
+
+Day 12 practice
+Cube: FinancePlan
+Reference context: NovaUSA, Actual, Jan–Mar 2027, ProductA, local USD
+Expected Q1 revenue: 165,000.00 USD
+Confirm the seeded view and assigned authoring group with the instructor.
+
+Independent educational resource by BISP Trainings.

@@ -1,0 +1,35 @@
+BISP Trainings | Nova Manufacturing
+Day 11 member-filter reference
+
+A filter tells a row, column or chooser which members to select. A prefix
+identifies the dimension. The complete data intersection also needs the
+remaining selections, which may come from the Cube View POV or another axis.
+
+Example                          Proved in the member preview
+A#NetRevenue                     One Account member, NetRevenue
+T#2027M1, T#2027M2               Two Time members, in January–February order
+A#IncomeStatement.Children       Immediate Account children of IncomeStatement
+A#IncomeStatement.Base           Base Account members under IncomeStatement
+
+In the canonical Nova hierarchy those children are also the base members.
+They are NetRevenue, COGS, DeptOpex,
+SalaryCost, BenefitCost and Depreciation. Compare the list with the assigned
+Account dimension. Display order can depend on the configured hierarchy.
+
+Read A# as Account, T# as Time and E# as Entity. A comma separates member
+scripts. Within one script, a colon joins selections from different dimensions.
+For example, E#NovaUSA:S#Actual qualifies an Entity and a Scenario.
+Specify one member or list per relevant row or column in the exercise.
+
+In the allowed scratch Cube View, use Application › Presentation › Cube Views.
+Choose Rows and Columns, the target row or column and its Member Filters tab.
+Open Member Filter Builder and use the version-matched preview or member check.
+Compare the selected names before opening the data preview. An empty or
+suppressed cell is a reason to check the full POV and data source.
+
+Q1 2027 NovaUSA / ProductA / Sales / CCSales / Periodic / Local USD
+Actual (Import) 52,500.00 + 55,000.00 + 57,500.00 = 165,000.00
+Budget (approved read Origin) 60,000.00 in each month = 180,000.00
+
+Discard experimental filters in the scratch view and restore the opening POV.
+See the OneStream Member Filter Builder and version-specific links in Day 11.

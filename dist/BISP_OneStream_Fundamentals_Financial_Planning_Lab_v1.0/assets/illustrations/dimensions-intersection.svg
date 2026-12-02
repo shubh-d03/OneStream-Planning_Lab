@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" role="img" aria-labelledby="title">
+  <title id="title">Dimensions are combined to locate one planning intersection</title>
+  <rect width="640" height="296" rx="12" fill="#edf3ff"/>
+  <g fill="#fff" stroke="#9fb8e2">
+    <rect x="20" y="34" width="140" height="57" rx="8"/><rect x="173" y="34" width="140" height="57" rx="8"/>
+    <rect x="326" y="34" width="140" height="57" rx="8"/><rect x="479" y="34" width="140" height="57" rx="8"/>
+    <rect x="91" y="112" width="140" height="57" rx="8"/><rect x="250" y="112" width="140" height="57" rx="8"/>
+    <rect x="409" y="112" width="140" height="57" rx="8"/>
+    <rect x="91" y="200" width="458" height="70" rx="8" fill="#dbe8ff"/>
+  </g>
+  <g fill="#35527d" font-family="system-ui" font-size="13" text-anchor="middle">
+    <text x="90" y="55">ENTITY</text><text x="243" y="55">SCENARIO</text><text x="396" y="55">TIME</text><text x="549" y="55">ACCOUNT</text>
+    <text x="161" y="133">DEPARTMENT</text><text x="320" y="133">PRODUCT</text><text x="479" y="133">COST CENTER</text>
+    <text x="320" y="226">ONE INTERSECTION · LOCAL USD · PERIODIC</text>
+  </g>
+  <g fill="#14253d" font-family="system-ui" font-size="18" font-weight="650" text-anchor="middle">
+    <text x="90" y="78">NovaUSA</text><text x="243" y="78">Budget</text><text x="396" y="78">2027M7</text><text x="549" y="78">NetRevenue</text>
+    <text x="161" y="155">Sales</text><text x="320" y="155">ProductA</text><text x="479" y="155">CCSales</text><text x="320" y="252">60,000.00 USD</text>
+  </g>
+  <path d="M320 174v18m-6-6 6 6 6-6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+</svg>

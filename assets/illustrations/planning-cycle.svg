@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 150" role="img" aria-labelledby="title">
+  <title id="title">Sales assumptions feed the monthly plan, which Finance reviews</title>
+  <rect width="660" height="150" rx="12" fill="#edf3ff"/>
+  <g fill="#fff" stroke="#a1b6db">
+    <rect x="20" y="40" width="177" height="70" rx="10"/>
+    <rect x="242" y="40" width="177" height="70" rx="10"/>
+    <rect x="463" y="40" width="177" height="70" rx="10"/>
+  </g>
+  <g fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 75h23m-7-7 7 7-7 7"/>
+    <path d="M430 75h22m-7-7 7 7-7 7"/>
+  </g>
+  <g fill="#14253d" font-family="system-ui, sans-serif" font-size="15" font-weight="650" text-anchor="middle">
+    <text x="108" y="72">Sales assumptions</text>
+    <text x="330" y="72">Monthly plan</text>
+    <text x="551" y="72">Finance review</text>
+  </g>
+  <g fill="#465974" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+    <text x="108" y="92">Units and price</text>
+    <text x="330" y="92">Revenue result</text>
+    <text x="551" y="92">Verify context</text>
+  </g>
+</svg>

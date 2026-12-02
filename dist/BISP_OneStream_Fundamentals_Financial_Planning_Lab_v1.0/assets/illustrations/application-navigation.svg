@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 253" role="img" aria-labelledby="title">
+  <title id="title">OnePlace runs assigned work and Application provides design areas</title>
+  <rect width="660" height="253" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M176 80v15H95v15m81-15h78v15"/>
+    <path d="M486 80v15H385v15m101-15h103v15m-98-15v15"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="24" y="25" width="300" height="54" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="174" y="48" font-size="15" font-weight="700" fill="#14253d">OnePlace</text>
+    <text x="174" y="68" font-size="13" fill="#35527d">Assigned work and reporting</text>
+    <rect x="336" y="25" width="300" height="54" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="486" y="48" font-size="15" font-weight="700" fill="#14253d">Application</text>
+    <text x="486" y="68" font-size="13" fill="#35527d">Model and artifact design</text>
+    <rect x="24" y="114" width="142" height="69" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="95" y="137" font-size="15" font-weight="700" fill="#14253d">Workflow</text>
+    <text x="95" y="157" font-size="13" fill="#35527d">Process tasks</text>
+    <rect x="182" y="114" width="142" height="69" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="253" y="137" font-size="15" font-weight="700" fill="#14253d">Cube Views</text>
+    <text x="253" y="157" font-size="13" fill="#35527d">Run reports</text>
+    <rect x="336" y="114" width="98" height="69" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="385" y="137" font-size="11.5" font-weight="700" fill="#14253d">Cube</text>
+    <text x="385" y="157" font-size="13" fill="#35527d">Model</text>
+    <rect x="442" y="114" width="97" height="69" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="490.5" y="137" font-size="11.5" font-weight="700" fill="#14253d">Data Collection</text>
+    <text x="490.5" y="157" font-size="13" fill="#35527d">Inputs</text>
+    <rect x="547" y="114" width="89" height="69" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="591.5" y="137" font-size="11.5" font-weight="700" fill="#14253d">Presentation</text>
+    <text x="591.5" y="157" font-size="13" fill="#35527d">Views</text>
+    <text x="330" y="222" font-size="13" font-weight="650" fill="#35527d">Follow a planning input from model to workflow to report</text>
+  </g>
+</svg>

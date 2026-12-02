@@ -1,0 +1,108 @@
+BISP Trainings | OneStream and financial planning quick reference
+NovaPlanning training model v1
+
+Use these notes alongside the named lessons. The instructor confirms the
+installed OneStream release, roles, prepared scope and any write or load.
+
+1. DIMENSIONS | Days 3–4
+   A dimension is a category. A member is a named item in that category.
+   FinancePlan uses Cube, Entity, Parent, Consolidation, Scenario, Time, View,
+   Account, Flow, Origin, Intercompany and User Defined selections UD1–UD8.
+   UD1 is department (Sales), UD2 is product (ProductA), and UD3 is cost
+   centre (CCSales). Unused UD4–UD8 are None in the training cube.
+   A cube data unit groups work by Cube, Entity, Parent, Consolidation,
+   Scenario and Time. A cell address also needs its other selections.
+
+2. METADATA | Days 4–6
+   Metadata includes names, properties and relationships. A base member has
+   no children. A member can be shared under an additional parent. ProductA
+   appears under both AllProducts and FocusProducts. Use one rollup at a time
+   when producing a total. Capture the before-state before making changes.
+   The preparation CSV is for review. Obtain native metadata from the
+   installed OneStream release through an instructor-approved extract.
+
+3. MEMBER FILTER SYNTAX | Day 11
+   A#NetRevenue selects one Account. A#IncomeStatement.Children selects its
+   parent account group's immediate children: NetRevenue, COGS, DeptOpex,
+   SalaryCost, BenefitCost and Depreciation in Nova.
+   T#2027M1, T#2027M2 lists two monthly Time members. A colon joins selections
+   in one address, as in E#NovaUSA:S#Actual.
+   Preview the members in the intended cube and scenario before saving.
+
+4. POINT OF VIEW | Days 11–12
+   The POV supplies shared selections. A row or column can supply others.
+   Compare the effective Entity, Scenario, Time, Account, Origin, View,
+   Consolidation and all slice members before comparing values.
+   January NovaUSA / Actual / Import / Periodic / Local, at the canonical
+   NetRevenue slice, reads 52,500.00 USD.
+
+5. CUBE VIEWS | Days 11–15
+   A Cube View defines rows, columns and other reporting or form settings.
+   Use accounts for rows and months for columns in the monthly revenue
+   report. Use Periodic, read the correct Origin and show the local currency.
+   Inspect the setup in the existing CVG_NovaTraining group. Verify design,
+   form assignment, access and eligible cells before entering data.
+
+6. SCENARIO CONFIGURATION | Day 7
+   Actual, Budget and Forecast are separate members. Compare their scenario
+   types, Workflow visibility and open periods in the prepared application.
+   Nova 2027 has January–March Actual, January–December Budget and April–
+   December Forecast. Workflow display alone does not define write access.
+
+7. WORKFLOW | Days 9–10
+   A profile represents a configured area of responsibility. Inspect the
+   profile, period, scenario and role. Nova Actual uses the assigned Import
+   task. Budget and Forecast use the assigned Forms task. An authorised
+   reviewer certifies where configured. Verify status and restore separately.
+
+8. DATA MANAGEMENT | Day 22
+   A group holds configured steps and sequences. A sequence executes its steps
+   in order. Compare the complete eligible source and target before copying.
+   The practice source is NovaUSA April 2027 Budget Forms and the target
+   is the matching Forecast Forms scope. Verify Task Activity and read both
+   scopes. Restore the target price to 52.00 USD after the copy.
+
+9. DATA INTEGRATION | Day 23
+   The data source reads a file. Transformation rules resolve source codes
+   into members. Check Import, Validate and Load in the assigned workflow.
+   Review US01 to NovaUSA, SKU-A to ProductA and 2027-01 to 2027M1.
+   Resolve duplicate keys or unmapped codes before the approved load.
+   Reconcile Stage and the matching Actual Import intersection independently.
+
+10. BUSINESS RULES AND MEMBER FORMULAS | Day 24
+    A member formula is attached to a member. A business rule is application
+    logic that can perform a broader task. Confirm calculation dependencies,
+    output scope and whether the result is stored or evaluated when read.
+    Conceptual pseudocode: NetRevenue = Units * UnitPrice.
+    Example: 1,200 * 50.00 = 60,000.00 USD before the price probe. Use the
+    reviewed sample and approved execution method in the assigned sandbox.
+
+11. EXCEL ADD-IN | Day 27
+    Connect the approved compatible Add-In to the training application. In
+    a Quick View, retrieve using the intended POV and ensure the username
+    and workbook point to the prepared scope. Submit only when the exercise
+    grants write access. Retrieve the result again and verify independently
+    in OneStream. The Excel Add-In guide links to official screen examples.
+
+12. FINANCIAL PLANNING CALCULATIONS | Days 16–20
+    Revenue = sold units x selling price. COGS = units x production unit cost.
+    Monthly pay = active headcount x annual salary / 12. Add benefits based
+    on pay. In Nova, straight-line depreciation starts in the service month
+    and divides cost less residual value by useful life in months.
+    Use natural positive expenses and deduct once. Use signed cash flows.
+    July baseline gives -21,000 CFO and -12,000 CFI. Opening 100,000 gives
+    closing cash of 67,000 USD. Assets and liabilities plus equity both
+    reach 123,800 USD. See the expected-results dataset for the schedules.
+
+13. VARIANCE ANALYSIS | Day 25
+    Signed variance = comparison value minus benchmark. Divide by the
+    absolute benchmark for a percentage when both values exist and the
+    benchmark is nonzero. July Forecast 62,400 minus Budget 60,000 = +2,400
+    USD, or +4.00%. More revenue is favourable in this example. A positive
+    variance on a positive expense amount means spending is higher.
+    OneStream VariancePercent(A, B) returns percentage points and does
+    not account for Account Type. In the Day 25 example use N2 with a
+    percent label. A missing value or zero benchmark makes a percentage
+    unavailable. Compare the same month, currency and reporting grain.
+
+OneStream reference sections are linked in Days 3, 7, 9, 11, 12, 22–25 and 27.

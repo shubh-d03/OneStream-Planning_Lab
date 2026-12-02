@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 172" role="img" aria-labelledby="title">
+  <title id="title">July income statement, cash flow and balance sheet links</title>
+  <rect width="720" height="172" rx="12" fill="#edf3ff"/>
+  <path d="M233 86h18m-5-5 5 5-5 5 M469 86h18m-5-5 5 5-5 5" fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="20" y="36" width="208" height="100" rx="9" fill="#fff" stroke="#93b2df"/>
+    <text x="124" y="66" font-size="17" font-weight="700" fill="#14253d">Income statement</text>
+    <text x="124" y="92" font-size="14" fill="#35527d">Revenue less expenses</text>
+    <text x="124" y="115" font-size="14" font-weight="600" fill="#14253d">EBIT −18,200 USD</text>
+    <rect x="256" y="36" width="208" height="100" rx="9" fill="#fff" stroke="#93b2df"/>
+    <text x="360" y="66" font-size="17" font-weight="700" fill="#14253d">Cash flow</text>
+    <text x="360" y="92" font-size="14" fill="#35527d">Working capital and capex</text>
+    <text x="360" y="115" font-size="14" font-weight="600" fill="#14253d">Cash change −33,000 USD</text>
+    <rect x="492" y="36" width="208" height="100" rx="9" fill="#dce9ff" stroke="#93b2df"/>
+    <text x="596" y="66" font-size="17" font-weight="700" fill="#14253d">Balance sheet</text>
+    <text x="596" y="92" font-size="14" fill="#35527d">Ending cash 67,000 USD</text>
+    <text x="596" y="115" font-size="14" font-weight="600" fill="#14253d">Both sides 123,800 USD</text>
+  </g>
+</svg>

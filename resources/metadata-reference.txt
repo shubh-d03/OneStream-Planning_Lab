@@ -1,0 +1,48 @@
+BISP TRAININGS
+OneStream Fundamentals & Financial Planning Lab
+Module 1 · Metadata reference sheet
+
+MODEL
+Application NovaPlanning. Cube FinancePlan. Calendar monthly.
+Corporate reporting USD. Local currencies NovaUSA USD, NovaIndia INR,
+NovaEurope EUR.
+
+SELECTIONS
+Entity       NovaEntity: NovaGroup > NovaUSA, NovaIndia, NovaEurope
+Scenario     NovaScenario: NovaPlanCycle > Actual, Budget, Forecast
+             The scenario parent organises selections.
+Account      NovaAccount: NetRevenue, Units, UnitPrice, COGS, DeptOpex
+Flow         NovaFlow. None for these exercises.
+Time         2027M1 January, 2027M2 February, 2027M7 July
+Parent       NovaGroup for the leaf-entity examples
+Consolidation Local when reading an entity's local currency
+View         Periodic when reading monthly values
+Origin       Import for seeded Actual. Forms for planned input.
+             Instructor verifies the effective report origin for outputs.
+Intercompany None in these examples
+UD1          NovaDepartment: AllDepartments > Sales, Operations, Finance
+UD2          NovaProduct: AllProducts > ProductA, ProductB, ProductC
+             FocusProducts > shared ProductA, ProductC
+UD3          NovaCostCenter: AllCostCenters > CCSales, CCOperations, CCFinance
+UD4–UD8      None for each unused slot in this model
+
+CELL ADDRESS
+Cube data unit coordinates:
+FinancePlan | NovaUSA | NovaGroup | Local | Actual | 2027M2
+Additional cell details:
+Periodic | NetRevenue | Flow None | Import | IC None | Sales | ProductA
+| CCSales | UD4–UD8 None
+Expected result 55,000.00 USD. With the same address except Account Units,
+the result is 1,100 units in the same cube data unit.
+
+HIERARCHY
+A base member has no children. A parent groups its children.
+Member properties describe the member. Relationship properties describe
+its placement and can affect how amounts contribute to a parent.
+ProductC appears under both product parents. It keeps one member ID.
+Read each reporting total separately when their members overlap.
+
+CONTROLS
+Use instructor-confirmed paths and roles. Inspect shared baseline objects
+in read mode. Use the disposable copy for Days 4 and 5 edits.
+Record the before state, intended change and evidence before handoff.

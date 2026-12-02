@@ -1,0 +1,69 @@
+BISP Trainings | Nova Manufacturing
+Module 3 Forms validation and recovery checkpoint
+
+Before practice
+[ ] Record installed OneStream and authoring client versions, sandbox copy,
+    responsible instructor, learner role and approved design objects.
+[ ] Verify the authoring group CVG_NovaTraining, read view CV_NovaPOVPractice
+    and the Q1 USA ProductA Actual Import and Budget read origins.
+[ ] Verify the July Budget Forms child under WF_NovaUSA, FP_NovaDrivers,
+    FTG_NovaDrivers, FT_NovaDrivers / CV_NovaDrivers and the expense objects.
+[ ] Record allowed writer and read-only roles. Verify open state, effective
+    cell permissions, protective row/column settings and the calculation
+    read Origin before enabling the exercise.
+[ ] Capture current design and bindings. Export or record the exact scoped
+    input state using the version-matched, instructor-approved method.
+    For D14, record all twelve scratch states, including zero vs no data.
+
+D14 month record
+Record each amount or "No data" in Opening and Restored. Reopen the grid for
+both readbacks. Enter the approved test readback in Saved.
+Month     Opening     Saved       Restored
+2027M1    ________    ________    ________
+2027M2    ________    ________    ________
+2027M3    ________    ________    ________
+2027M4    ________    ________    ________
+2027M5    ________    ________    ________
+2027M6    ________    ________    ________
+2027M7    ________    ________    ________
+2027M8    ________    ________    ________
+2027M9    ________    ________    ________
+2027M10   ________    ________    ________
+2027M11   ________    ________    ________
+2027M12   ________    ________    ________
+
+Validation
+[ ] D11 filter preview returns one account, two periods and the immediate
+    IncomeStatement children. The Q1 Actual and Budget totals agree.
+[ ] D12 verifies 165,000.00 USD Q1 revenue and 54,000.00 USD July expenses
+    with the designed axes, Periodic, local USD and confirmed read origins.
+[ ] D13 authorised July planner can enter Units and UnitPrice in the Sales
+    slice and DeptOpex in the Operations slice; protected results and
+    reviewed read-only design behave as intended.
+[ ] D14 verifies twelve scratch periods at 6,200.00 USD, total 74,400.00 USD.
+[ ] D15 records the three resolved entity choices and the read-only
+    local results of 60,000.00 USD, 1,845,000.00 INR and 15,180.00 EUR.
+
+Recovery
+Stop further writes after an unexpected scope, lock, partial update or role
+failure. Record the POV, object names, state and changed cells. Have the
+instructor restore the verified before-state or replace the disposable copy.
+For D13, restore the approved design, bindings and scoped data if affected,
+rerun the approved calculations, and open a fresh report to verify the result.
+For D14, compare each of the twelve cells to the exact documented opening
+value or no-data status. Check nearby slices and the separate July anchor.
+For D15, revert Entity to the approved fixed NovaUSA setting if the prompt
+fails. Have the instructor verify the scope and version-matched reference.
+
+Module 4 handoff
+[ ] Provide an open, clean NovaPlanning copy with the approved Forms
+    bindings and scoped authorised planner. Keep D14 test amounts in a
+    separate disposable copy until recovery is verified.
+[ ] D16 revenue anchor: NovaUSA / ProductA / Sales / CCSales / Budget
+    2027M7, 1,200 Units × 50.00 USD = 60,000.00 USD.
+[ ] D17 expense anchor: NovaUSA / Operations / product None / CCOperations
+    / Budget 2027M7, DeptOpex 6,000.00 USD. Preserve the separate ProductA
+    UnitCost 20.00 and derived COGS 24,000.00 USD fixtures.
+[ ] Record reviewer confirmation, calculation method, evidence location and
+    remaining setup dependencies. Portal checks record learner activity.
+    The instructor separately records the live verification result.

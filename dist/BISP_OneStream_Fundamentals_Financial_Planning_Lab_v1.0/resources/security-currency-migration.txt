@@ -1,0 +1,33 @@
+BISP Trainings | Nova Manufacturing
+Day 28 security, currency and migration reference
+
+Effective access
+Check the assigned user and group. Read the relevant application role,
+object access, member visibility, cube data read/write controls and the
+workflow assignment and state. Review an approved demonstration or
+record with the instructor. This exercise keeps security settings intact.
+
+Training group         Assigned reports    Open Forms        Certification
+GRP_NovaPlanner        Approved scope      Scoped inputs     Outside this lab
+GRP_NovaReviewer       Assigned unit       Read-only         If assigned
+GRP_NovaInstructor     Assigned training   Supervises        If authorised
+
+July 2027 Budget revenue by currency
+Entity       Local revenue       USD per local unit   Translated USD
+NovaUSA          60,000.00 USD          1.00                60,000.00
+NovaIndia     1,845,000.00 INR          0.012               22,140.00
+NovaEurope       15,180.00 EUR          1.10                16,698.00
+Total                                                       98,838.00
+Multiply in the quoted direction. Compare the same period and scenario.
+Check the configured rates, rate type, Consolidation selection and actual
+readback with the instructor. These are fixed Nova classroom rates.
+
+Migration lifecycle
+1. Inventory versions, source scope, dependencies and intended artefacts.
+2. Confirm a restorable target backup and the selected export type.
+3. Review the extract and compare against the inventory. The documented
+   application structure ZIP option excludes cube data and FX rates.
+4. In a future authorised migration, prove the version-matched deployment
+   in a disposable target, reconcile it and get an independent review.
+The Day 28 task ends after the inventory review or optional authorised
+instructor export from the training environment. It performs no load.

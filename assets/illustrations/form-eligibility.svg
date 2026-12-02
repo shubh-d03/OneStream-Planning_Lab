@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 166" role="img" aria-labelledby="title">
+  <title id="title">Checks for a writable planning cell</title>
+  <rect width="740" height="166" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round">
+    <path d="M182 83h15m-4-4 4 4-4 4 M362 83h15m-4-4 4 4-4 4 M542 83h15m-4-4 4 4-4 4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="20" y="44" width="160" height="78" rx="9" fill="#fff" stroke="#9fb8e2"/>
+    <text x="100" y="77" font-size="15" font-weight="700" fill="#14253d">View design</text>
+    <text x="100" y="100" font-size="13" fill="#35527d">Input enabled</text>
+    <rect x="200" y="44" width="160" height="78" rx="9" fill="#fff" stroke="#9fb8e2"/>
+    <text x="280" y="77" font-size="15" font-weight="700" fill="#14253d">Intersection</text>
+    <text x="280" y="100" font-size="13" fill="#35527d">Valid base members</text>
+    <rect x="380" y="44" width="160" height="78" rx="9" fill="#fff" stroke="#9fb8e2"/>
+    <text x="460" y="77" font-size="15" font-weight="700" fill="#14253d">Role and workflow</text>
+    <text x="460" y="100" font-size="13" fill="#35527d">Write access and open</text>
+    <rect x="560" y="44" width="160" height="78" rx="9" fill="#dce9ff" stroke="#9fb8e2"/>
+    <text x="640" y="77" font-size="15" font-weight="700" fill="#14253d">Editable inputs</text>
+    <text x="640" y="100" font-size="13" fill="#35527d">Units and UnitPrice</text>
+  </g>
+</svg>

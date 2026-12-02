@@ -1,0 +1,59 @@
+BISP Trainings | Nova Manufacturing
+Day 30 course revision and troubleshooting guide
+
+Trace the course from scope to evidence
+1. Fundamentals and metadata (Days 1–5): Find the cube, dimension, member,
+   hierarchy and complete intersection. Verify the effective assignments.
+2. Application and workflow (Days 6–10): Check the scenario, period,
+   workflow, role and task state. Keep metadata changes reversible.
+3. Cube Views and forms (Days 11–15): Confirm POV, member filters and
+   display scope. Check form binding and the authorised input intersection.
+4. Financial planning (Days 16–20): Reconcile Units × UnitPrice, fixed and
+   variable costs, headcount, depreciation, cash and both statement totals.
+5. Forecast and integration (Days 21–25): Check cutover, Stage records,
+   mappings, approved processing, comparable periods and variance base.
+6. Reporting and implementation (Days 26–30): Match dashboard and Quick
+   View context, verify access, translate before adding and retain recovery.
+
+Troubleshooting decisions
+- Missing member: check hierarchy, cube dimension assignment and visibility.
+- Blank January Forecast: verify scenario, date and Origin. Read the
+  reconciled January Actual separately.
+- Invalid data intersection: match entity, product, department, cost
+  center and other members to the approved source and target use case.
+- Read-only cell: distinguish report design from the authorised input form.
+- Workflow denied or certified: verify coverage, role and state with the
+  instructor. Ask for the approved open copy if the work needs a write.
+- SKU-X in Stage: correct the source to the approved SKU-A file, validate
+  mappings and intersections, and reconcile the three rows before load.
+- Old calculation: confirm the saved driver, approved run, POV and output
+  Origin. Recalculate only the scoped training case.
+- Surprising variance: compare matching scopes and inspect denominator.
+  Show amount independently of percentage when the comparator is zero.
+
+Try before checking the answers
+1. January Actual reconciles but a dashboard shows Forecast and a blank.
+   What should you inspect before editing the model?
+2. A certified workflow rejects the same planner who entered July earlier.
+   Which check comes before seeking an alternative input route?
+3. A July price probe adds 1,200.00 USD revenue and AR rises 600.00.
+   Explain the cash impact and the restored baseline.
+4. A valid expense rises from 6,000.00 to 6,200.00 USD.
+   Give the signed variance, percentage and business meaning.
+
+Review answers
+1. Inspect the resolved scenario, time and Origin. January raw Forecast
+   has no data. Read the same month at the intended Actual Import scope.
+2. Verify the assigned role and workflow status. Use an approved open copy
+   if authorised. Keep the certified workflow intact.
+3. Cash increases 600.00 USD to 67,600.00. Restoring the price and running
+   the approved calculation returns cash to 67,000.00 USD.
+4. +200.00 USD and +3.33%, unfavourable for positive expense magnitudes.
+
+Instructor-led discussion
+- What evidence would distinguish hidden metadata from an invalid data cell?
+- Which report proves the edited value was stored, and which proves the
+  calculation or reconciliation used it?
+- What makes an actual-versus-forecast comparison a test of forecast
+  accuracy, and what should happen when the relevant snapshot is missing?
+- What would you retain before authorising a repeat run or migration test?

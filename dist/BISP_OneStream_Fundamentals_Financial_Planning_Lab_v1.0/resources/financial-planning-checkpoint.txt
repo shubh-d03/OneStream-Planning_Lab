@@ -1,0 +1,62 @@
+BISP Trainings | Nova Manufacturing
+Integrated July model and Module 4 completion checkpoint
+
+Scope
+NovaPlanning / FinancePlan / NovaUSA / Budget / July 2027 / Periodic / Local USD.
+Use the restored open Forms copy from Module 3. Verify effective parent,
+role, output Origin and the instructor-tested calculation or report path.
+The two adjoining CSV files contain assumptions and expected answers for
+the exercises. Use the named forms for live entry. The annual expense
+example, workforce movement and alternative asset timing are browser cases.
+
+Integrated model
+1. Sales / ProductA / CCSales: 1,200 Units × 50.00 UnitPrice = 60,000.00.
+2. Operations / ProductA / CCOperations: the same 1,200 units × 20.00 UnitCost
+   = 24,000.00 COGS; gross profit is 36,000.00.
+3. Operations / None / CCOperations: DeptOpex 6,000.00; salary 40,000.00;
+   benefits 8,000.00; depreciation 200.00. EBIT is −18,200.00.
+4. Entity-wide: AR = 60,000.00 × 15/30 = 30,000.00, up 5,000.00.
+   AP = 24,000.00 × 15/30 = 12,000.00, up 2,000.00.
+   Inventory remains 15,000.00. COGS serves as the credit purchases proxy.
+5. CFO = −18,200.00 + 200.00 − 5,000.00 − 0.00 + 2,000.00 = −21,000.00.
+   CFI = −12,000.00. No financing, tax, interest or dividends are modeled.
+   Cash movement = −33,000.00. Ending cash = 100,000.00 − 33,000.00.
+6. The July statement rolls forward the complete June opening model.
+
+Balance sheet                   June close (USD)    July close (USD)
+Cash                                  100,000.00           67,000.00
+Receivables                            25,000.00           30,000.00
+Inventory                              15,000.00           15,000.00
+Gross PP&E                                  0.00           12,000.00
+Accumulated depreciation (deduct)           0.00              200.00
+Net PP&E                                    0.00           11,800.00
+Total assets                          140,000.00          123,800.00
+Payables                               10,000.00           12,000.00
+Equity                                130,000.00          111,800.00
+Liabilities and equity                140,000.00          123,800.00
+Balance check                               0.00                0.00
+
+Amounts use local USD. Expenses and accumulated depreciation are positive
+magnitudes that the statements deduct once. Cash flow records outflows
+as negative. Equity carries the period operating loss under the stated
+zero assumptions. Monthly activity sums over time. Check stocks and counts
+at the last period rather than adding their monthly closing balances.
+
+Completion and recovery
+[ ] Record the training build, role, form bindings, calculation method and
+    effective output Origin for each readback.
+[ ] Return the July revenue and expense anchors to 1,200 units at 50.00 USD
+    and 6,000.00 USD DeptOpex. Verify 1,200 units at 20.00 USD yield COGS 24,000.00.
+[ ] Verify July headcount 10, annual salary 48,000.00 USD, benefit rate
+    0.20, Capex 12,000.00 USD, useful life 60 months, AR/AP days 15 and
+    ending inventory 15,000.00 USD. Retain the verified opening balances.
+[ ] Confirm the restored cash bridge and both full balance sheet totals.
+[ ] Keep the dated evidence and planned vs. observed readback. For live
+    practice have the instructor verify the restoration and sign off.
+
+Module 5 handoff
+Retain the July Budget opening/closing evidence and restored driver copy,
+the Actual Q1 read scope and Forecast Apr–Dec input scope. Preserve the
+existing scenario boundaries for D21. Prepare a separate authorised copy
+for D22–D23, with verified scope and recovery. If any state or readback
+is uncertain, have the instructor restore the Module 4 checkpoint first.

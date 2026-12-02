@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 284" role="img" aria-labelledby="title">
+  <title id="title">The FinancePlan root groups regional Base Input and corporate Review profiles</title>
+  <rect width="660" height="284" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round">
+    <path d="M330 77v19H88v16"/>
+    <path d="M330 96h243v16"/>
+    <path d="M250 96v16"/>
+    <path d="M412 96v16"/>
+    <path d="M88 179v26"/>
+    <path d="M570 179v50H198m6-5-6 5 6 5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="208" y="23" width="245" height="52" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="330.5" y="45" font-size="13" font-weight="700" fill="#14253d">FinancePlan</text>
+    <text x="330.5" y="63" font-size="11" fill="#35527d">Cube Root</text>
+    <rect x="12" y="113" width="152" height="65" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="88" y="135" font-size="13" font-weight="700" fill="#14253d">WF_NovaUSA</text>
+    <text x="88" y="153" font-size="11" fill="#35527d">NovaUSA input</text>
+    <rect x="174" y="113" width="152" height="65" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="250" y="135" font-size="13" font-weight="700" fill="#14253d">WF_NovaIndia</text>
+    <text x="250" y="153" font-size="11" fill="#35527d">NovaIndia input</text>
+    <rect x="336" y="113" width="152" height="65" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="412" y="135" font-size="13" font-weight="700" fill="#14253d">WF_NovaEurope</text>
+    <text x="412" y="153" font-size="11" fill="#35527d">NovaEurope input</text>
+    <rect x="498" y="113" width="150" height="65" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="573" y="135" font-size="13" font-weight="700" fill="#14253d">WF_NovaCorporate</text>
+    <text x="573" y="153" font-size="11" fill="#35527d">Corporate review</text>
+    <rect x="12" y="207" width="183" height="51" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="103.5" y="229" font-size="13" font-weight="700" fill="#14253d">Budget Forms child</text>
+    <text x="103.5" y="247" font-size="11" fill="#35527d">FP_NovaDrivers → FT_NovaDrivers</text>
+    <text x="396" y="222" font-size="11" fill="#35527d">Exercise review dependency</text>
+  </g>
+</svg>

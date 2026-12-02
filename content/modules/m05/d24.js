@@ -1,0 +1,75 @@
+import { choice, cubeViewReference, exercise, lesson, number, practice, workflowReference } from './common.js';
+
+const dynamicExpression = 'GetDataCell(CVC(UnitsInput) * CVC(PriceInput)):Name(Revenue Check)';
+const apiExample = [
+  "' Return a cell on demand from the current training POV.",
+  'Return api.Data.GetDataCell("A#Units:O#Forms * A#UnitPrice:O#Forms")',
+].join('\n');
+
+export const chapter = lesson(24, {
+  title: 'Introduction to Business Rules, Member Formulas and Driver-Based Calculations',
+  overview: 'Trace Units and UnitPrice to revenue. Compare a dynamic report check with a stored result and edit a small expression in an assigned view.',
+  objectives: ['Explain what a business rule and a member formula do.', 'Identify the dependencies of the revenue calculation.', 'Implement and test a read-only driver check in a scratch Cube View.'],
+  preparation: 'The instructor prepares CV_NovaDriverCheck with named input columns and verifies July Budget data. They provide a read-only example of a configured stored member formula or BR_NovaPlanDrivers and identify its approved execution action.',
+  concept: 'A member formula attaches logic to a member. A Finance business rule can hold reusable logic or coordinate a calculation. Stored results are written during processing. A dynamic result is evaluated when requested.',
+  businessContext: 'Finance wants to explain why a revenue readback differs after someone changes July Units. The dynamic check and the last stored calculation can reflect different inputs until the approved processing runs.',
+  learn: [
+    { title: 'Read the business formula first', text: 'At one entity, product, scenario and month, multiply valid Units by the selling price at the same input grain. A missing value calls for a data check. A recorded zero is a valid amount.' },
+    { title: 'Follow the dependency', columns: ['Input or result', 'Example', 'What to check'], rows: [
+      ['Units and UnitPrice', '1,200 × 50.00 USD', 'Match both source intersections and read the approved Forms Origin.'],
+      ['Dynamic report check', '60,000.00 USD on query', 'The check reads the current input cells in Data Explorer.'],
+      ['Stored NetRevenue', '60,000.00 USD after processing', 'Reopen the verified output Origin after the instructor-approved run.'],
+    ] },
+    { title: 'Read the expression one piece at a time', text: 'CVC looks up a named column in the same Cube View row. Multiply the two returned values. Name supplies the heading. The optional VB.NET example uses the documented API inside a DynamicCalc member formula, where api is supplied by the engine.' },
+  ],
+  technical: 'The dynamic GetDataCell API example is a formula body for an instructor-preconfigured DynamicCalc member, using fully seeded inputs. It is not a standalone rule. If production logic must handle missing inputs, the author checks the source cell statuses. The portal blocks its stored-run rehearsal on missing Units. The live beginner exercise edits only report math.',
+  context: 'CV_NovaDriverCheck / July Budget / UnitsInput × PriceInput',
+  visual: { title: 'Trace the two result paths', source: './assets/illustrations/calculation-dependencies.svg',
+    description: 'Units and price feed a dynamic check on query and a stored result after an approved run.',
+    caption: 'The two readbacks agree after they use the same inputs.',
+    steps: ['Read the saved Units and UnitPrice.', 'Multiply to display a dynamic check.', 'Use the approved run for a stored result and compare the readbacks.'] },
+  simulation: 'driver-rule',
+  hint: 'Choose 1,240 Units. The dynamic check should show 62,000.00 while the stored example remains 60,000.00 until you run it.',
+  exercise: exercise(24, {
+    title: 'Implement a small July driver check', requirement: 'Give Finance a read-only cross-check of the revenue drivers.',
+    objective: 'Inspect a prepared calculation and implement a named-column multiplication.',
+    navigation: 'Use Application › Presentation › Cube Views and Rows and Columns › Member Filters › Member Filter Builder. Use Open Data Explorer to read the result. The instructor shows their stored formula or rule using the verified authoring route.',
+    scope: [['View', 'CVG_NovaTraining / CV_NovaDriverCheck / Can Modify Data False'],
+      ['Inputs', 'Budget / 2027M7 / Forms. UnitsInput column A#Units. PriceInput column A#UnitPrice.'],
+      ['Calculated column', 'RevenueCheck internally, Revenue Check displayed']],
+    snippets: [['Cube View column filter — multiplies the two named inputs', dynamicExpression],
+      ['Optional VB.NET dynamic member formula body — instructor review only', apiExample]],
+    steps: [
+      { id: 'inspect', text: 'Trace the two input cells and the instructor’s stored calculation. Confirm the July POV and its output Origin.' },
+      { id: 'build', text: 'Add the RevenueCheck column in your scratch view and insert the supplied CVC expression. Check that the input columns use the exact internal names.' },
+      { id: 'preview', text: 'Run Data Explorer. Compare 1,200 × 50.00 with the 60,000.00 report result and the approved stored readback.' },
+      { id: 'test', text: 'If authorised, write 1,240 Units in the separate July Forms input, refresh the check and verify 62,000.00. Use the confirmed processing action only if the instructor has prepared the stored comparison. Restore 1,200 and verify both baselines.' },
+    ],
+    rehearsal: 'Use Explore to change Units, compare both results before and after the run, and restore the original drivers.',
+    intermediate: 'The dynamic check reads 60,000.00 USD under the opening assumptions.',
+    expected: 'The approved 1,240-unit test reads 62,000.00 USD, then restoration returns the check to 60,000.00.',
+    verify: 'Compare both named input columns with the form and check the output value by multiplication. Verify the scratch Cube View is read-only.',
+    issues: [['The check is blank or fails', 'Inspect the input Origin, July POV and both exact column names.'], ['The stored result is older', 'Compare saved inputs and check with the instructor whether the approved processing ran.']],
+  }),
+  challenge: practice(24, {
+    title: 'Compare no data and a recorded zero', requirement: 'Explain whether the check can return a valid zero.',
+    objective: 'Identify the difference between no data and a valid zero price.',
+    scope: [['Browser inputs', 'No data in Units first, then 1,200 and UnitPrice 0.00']],
+    steps: [{ id: 'blank', text: 'Choose No data and attempt the stored run. Record the result.' }, { id: 'zero', text: 'Restore Units to 1,200 and set price to zero. Compare the check with the missing case.' }],
+    intermediate: 'The missing input blocks the simulated run.',
+    expected: 'The recorded zero price yields 0.00 revenue after a valid run.',
+    verify: 'Identify which run is permitted and confirm that a dash means an unavailable result.',
+  }),
+  questions: [
+    choice('member', 'Where is a member formula attached?', ['A dimension member', 'A CSV header', 'A chart legend'], 0, 'A member formula is defined on a member.'),
+    choice('dynamic', 'When does the dynamic check calculate?', ['When a CSV is downloaded', 'When the view requests it', 'Only at year end'], 1, 'A dynamic result displays when requested.'),
+    choice('stored', 'What updates a stored result in this lab?', ['Changing the report title', 'Opening the column editor', 'The approved processing action'], 2, 'The stored amount changes after the configured run.'),
+    number('result', 'Enter revenue in USD for 1,240 units and 50.00 per unit.', 62000, 'Multiply the two drivers at the same intersection.'),
+    choice('missing', 'How should you treat missing Units?', ['Investigate the missing input', 'Treat it as a stored zero', 'Change the currency'], 0, 'Missing and stored zero have different meanings.'),
+  ],
+  summary: 'Trace the inputs and calculation timing before comparing results.',
+  next: 'Day 25 uses the same discipline for scenario comparisons.',
+  references: [cubeViewReference, workflowReference,
+    ['OneStream 9.0.4, Create Dynamic Calculations', 'https://documentation.onestream.com/9.0.4/Content/Design%20and%20Reference/Cube%20Views/Create%20Dynamic%20Calculations.html'],
+    ['OneStream 9.0.5, Finance Key Functions', 'https://documentation.onestream.com/9.0.5/Content/Design%20and%20Reference/Financial%20Model%20Guides/Key%20Functions.html']],
+});

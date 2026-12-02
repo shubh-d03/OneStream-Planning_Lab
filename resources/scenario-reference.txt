@@ -1,0 +1,32 @@
+BISP TRAININGS
+OneStream Fundamentals & Financial Planning Lab
+Module 2 · Scenario reference table
+
+NovaPlanning / FinancePlan / NovaScenario / NovaPlanCycle
+Use monthly Time selections and confirm Periodic View for single-month reports.
+
+Member    Intended type    2027 data and use             Training control
+Actual    Actual           Jan–Mar recorded results     Read-only baseline
+Budget    Budget           Jan–Dec approved plan        Only scoped practice writes
+Forecast  Forecast         Apr–Dec updated input        Approved Forms scope
+Outlook   Report result    Q1 Actual + Apr–Dec Forecast Each month appears once
+
+The Actual fixture also has all twelve months of 2026. After March 2027,
+Actual revenue is absent from this fixture. Forecast input before April is
+absent. Read the outlook as a report result, with explicit source by month.
+
+For Budget and Forecast, record:
+[ ] Scenario member and Scenario Type.
+[ ] Use in Workflow and Workflow Tracking Frequency.
+[ ] Default View and the actual read View in the approved report.
+[ ] Effective form and permission scope, including Forecast input start.
+[ ] Instructor build/client and any differences from the course design.
+
+Tracking frequency governs displayed periods. Verify write access separately.
+
+NovaUSA / ProductA / local USD checkpoints
+February Actual         55,000.00 USD
+July Budget             60,000.00 USD (1,200 × 50.00)
+July Forecast           62,400.00 USD (1,200 × 52.00)
+July difference         +2,400.00 USD
+Full-year outlook      726,600.00 USD (165,000.00 + 561,600.00)

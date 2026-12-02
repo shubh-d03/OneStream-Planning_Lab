@@ -1,0 +1,55 @@
+dimension,parent,member,relationship,checkpoint,description
+NovaEntity,,NovaGroup,Top-level,Canonical model,Reporting or organisation parent
+NovaEntity,NovaGroup,NovaUSA,Primary,Canonical model,
+NovaEntity,NovaGroup,NovaIndia,Primary,Canonical model,
+NovaEntity,NovaGroup,NovaEurope,Primary,Canonical model,
+NovaScenario,,NovaPlanCycle,Top-level,Canonical model,Reporting or organisation parent
+NovaScenario,NovaPlanCycle,Actual,Primary,Canonical model,
+NovaScenario,NovaPlanCycle,Budget,Primary,Canonical model,
+NovaScenario,NovaPlanCycle,Forecast,Primary,Canonical model,
+NovaDepartment,,AllDepartments,Top-level,Canonical model,Reporting or organisation parent
+NovaDepartment,AllDepartments,Sales,Primary,Canonical model,
+NovaDepartment,AllDepartments,Operations,Primary,Canonical model,
+NovaDepartment,AllDepartments,Finance,Primary,Canonical model,
+NovaProduct,,AllProducts,Top-level,Canonical model,Reporting or organisation parent
+NovaProduct,AllProducts,ProductA,Primary,Canonical model,
+NovaProduct,AllProducts,ProductB,Primary,Canonical model,
+NovaProduct,AllProducts,ProductC,Primary,Canonical model,
+NovaProduct,,FocusProducts,Top-level,Canonical model,Reporting or organisation parent
+NovaProduct,FocusProducts,ProductA,Shared,Canonical model,
+NovaProduct,FocusProducts,ProductC,Shared,Canonical model,
+NovaCostCenter,,AllCostCenters,Top-level,Canonical model,Reporting or organisation parent
+NovaCostCenter,AllCostCenters,CCSales,Primary,Canonical model,
+NovaCostCenter,AllCostCenters,CCOperations,Primary,Canonical model,
+NovaCostCenter,AllCostCenters,CCFinance,Primary,Canonical model,
+NovaAccount,,PlanDrivers,Top-level,Canonical model,Reporting or organisation parent
+NovaAccount,PlanDrivers,Units,Primary,Canonical model,
+NovaAccount,PlanDrivers,UnitPrice,Primary,Canonical model,
+NovaAccount,PlanDrivers,UnitCost,Primary,Canonical model,
+NovaAccount,PlanDrivers,Headcount,Primary,Canonical model,
+NovaAccount,PlanDrivers,AnnualSalary,Primary,Canonical model,
+NovaAccount,PlanDrivers,BenefitPct,Primary,Canonical model,
+NovaAccount,PlanDrivers,UsefulLifeMonths,Primary,Canonical model,
+NovaAccount,PlanDrivers,ARDays,Primary,Canonical model,
+NovaAccount,PlanDrivers,APDays,Primary,Canonical model,
+NovaAccount,,IncomeStatement,Top-level,Canonical model,Reporting or organisation parent
+NovaAccount,IncomeStatement,NetRevenue,Primary,Canonical model,
+NovaAccount,IncomeStatement,COGS,Primary,Canonical model,
+NovaAccount,IncomeStatement,DeptOpex,Primary,Canonical model,
+NovaAccount,IncomeStatement,SalaryCost,Primary,Canonical model,
+NovaAccount,IncomeStatement,BenefitCost,Primary,Canonical model,
+NovaAccount,IncomeStatement,Depreciation,Primary,Canonical model,
+NovaAccount,,BalanceSheet,Top-level,Canonical model,Reporting or organisation parent
+NovaAccount,BalanceSheet,Cash,Primary,Canonical model,
+NovaAccount,BalanceSheet,AR,Primary,Canonical model,
+NovaAccount,BalanceSheet,Inventory,Primary,Canonical model,
+NovaAccount,BalanceSheet,GrossPPE,Primary,Canonical model,
+NovaAccount,BalanceSheet,AccumDep,Primary,Canonical model,
+NovaAccount,BalanceSheet,AP,Primary,Canonical model,
+NovaAccount,BalanceSheet,Equity,Primary,Canonical model,
+NovaAccount,,CashMovements,Top-level,Canonical model,Reporting or organisation parent
+NovaAccount,CashMovements,Capex,Primary,Canonical model,
+NovaAccount,CashMovements,CFO,Primary,Canonical model,
+NovaAccount,CashMovements,CFI,Primary,Canonical model,
+NovaCostCenter,AllCostCenters,CCTrainingReview,Primary,Day 6 before,Training review
+NovaCostCenter,AllCostCenters,CCTrainingReview,Primary,Day 6 proposed,Bulk metadata practice

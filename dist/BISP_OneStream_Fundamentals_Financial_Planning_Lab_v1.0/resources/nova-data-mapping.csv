@@ -1,0 +1,30 @@
+source_field,source_value,target_dimension_or_check,target_value,instruction
+entity_code,US01,Entity,NovaUSA,Exact match
+product_code,SKU-A,UD2,ProductA,Exact match
+currency,USD,Entity currency check,USD,Validate for NovaUSA
+entity_code,IN01,Entity,NovaIndia,Exact match
+product_code,SKU-B,UD2,ProductB,Exact match
+currency,INR,Entity currency check,INR,Validate for NovaIndia
+entity_code,EU01,Entity,NovaEurope,Exact match
+product_code,SKU-C,UD2,ProductC,Exact match
+currency,EUR,Entity currency check,EUR,Validate for NovaEurope
+department_code,SLS,UD1,Sales,Exact match
+cost_center_code,CC-SLS,UD3,CCSales,Exact match
+account_code,UNIT,Account,Units,Whole units
+account_code,PRICE,Account,UnitPrice,Local currency per unit
+account_code,REV,Account,NetRevenue,Local currency total
+period,2026-01,Time,2026M1,Verify same month in Workflow POV
+period,2026-02,Time,2026M2,Verify same month in Workflow POV
+period,2026-03,Time,2026M3,Verify same month in Workflow POV
+period,2026-04,Time,2026M4,Verify same month in Workflow POV
+period,2026-05,Time,2026M5,Verify same month in Workflow POV
+period,2026-06,Time,2026M6,Verify same month in Workflow POV
+period,2026-07,Time,2026M7,Verify same month in Workflow POV
+period,2026-08,Time,2026M8,Verify same month in Workflow POV
+period,2026-09,Time,2026M9,Verify same month in Workflow POV
+period,2026-10,Time,2026M10,Verify same month in Workflow POV
+period,2026-11,Time,2026M11,Verify same month in Workflow POV
+period,2026-12,Time,2026M12,Verify same month in Workflow POV
+period,2027-01,Time,2027M1,Verify same month in Workflow POV
+period,2027-02,Time,2027M2,Verify same month in Workflow POV
+period,2027-03,Time,2027M3,Verify same month in Workflow POV

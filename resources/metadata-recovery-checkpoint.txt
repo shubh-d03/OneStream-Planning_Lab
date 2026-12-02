@@ -1,0 +1,59 @@
+BISP TRAININGS
+Metadata recovery checkpoint · Module 1 to Module 2
+
+Use this worksheet with the instructor before any metadata change in a
+disposable NovaPlanning copy. Browser rehearsal uses the same checks
+against the course fixture. Keep learner progress and instructor live
+verification as separate evidence.
+
+1. AUTHORISE AND RECORD THE BEFORE STATE
+Date / platform build / client:
+Disposable sandbox label / copy or snapshot identifier:
+Instructor and recovery owner:
+Exercise and permitted role:
+Approved dimension and object scope:
+Reference report, scenario, month, entity, currency and origin:
+Before-state artifact and approved storage location:
+Record member names, descriptions, direct parent-child edges and
+applicable aggregation weights. Retain an instructor-held version-matched
+scoped metadata extract or restorable copy and verify that it can be restored.
+
+2. EXPECTED SCOPE AND RECONCILIATION
+Day 4. NovaCostCenter (UD3), CCTrainingReview under AllCostCenters.
+Opening Default Description: Training review
+Temporary description: Cost center for metadata practice
+Expected restore: opening description and parent. The member carries no data.
+
+Day 5. NovaProduct (UD2) in the disposable exercise copy.
+Before: AllProducts > ProductA, ProductB, ProductC.
+Before: FocusProducts > ProductA only. ProductTrainingSpare is absent.
+During: add ProductTrainingSpare beneath AllProducts with no data.
+During: add FocusProducts > existing ProductC with full contribution.
+Retain AllProducts > ProductC.
+Expected report at NovaEurope, Budget, July 2027, Periodic, local EUR:
+ProductC and AllProducts are 15,180.00 before and after.
+FocusProducts changes from no contributing data to 15,180.00.
+The canonical shared baseline keeps ProductA and ProductC under FocusProducts.
+
+3. RECOVER AND VERIFY
+Pause edits if the dimension, prior value, relationship, amount or scope
+differs from the checkpoint. Share the affected object and exact report
+context with the instructor. Cancel unsaved changes when available.
+For a saved change the recovery owner uses the approved scoped restore or
+resets the disposable copy. Verify the recorded edge list and description,
+check that exercise-only members are absent where expected, and rerun the
+opening report comparison. Use approved recovery actions for the copy.
+
+Requested recovery / owner / time:
+Before and after comparison:
+Opening report values matched after restore:
+Practice mode (performed, observed or rehearsed):
+Instructor live verification and approval:
+
+4. DAY 6 HANDOFF
+Mark the copy restored or record the variance that still blocks release.
+Provide the authorised version-matched scoped extract identifier, object
+list, relationship diff and evidence of a tested restore. Start Day 6
+metadata load/extract work from an approved baseline and separate scratch
+target. The instructor verifies format, upload controls and recovery
+before a live load.

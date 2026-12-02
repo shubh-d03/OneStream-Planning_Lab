@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Installation and launch | BISP Trainings OneStream lab</title>
+  <link rel="icon" href="../assets/brand/bisp-logo.png" type="image/png">
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <main class="page guide stack">
+    <header class="page-title stack">
+      <div class="guide-brand"><span class="logo-frame"><img src="../assets/brand/bisp-logo.png" width="1057" height="531" alt=""></span><p class="eyebrow">BISP Trainings · v1.0</p></div>
+      <h1>Installation and launch</h1>
+      <p>OneStream Fundamentals &amp; Financial Planning Lab</p>
+    </header>
+    <section class="card stack">
+      <h2>Start from the ZIP</h2>
+      <ol>
+        <li>Extract the entire archive to a regular folder. Keep its files and subfolders together.</li>
+        <li>Install Node.js 22 or later if needed. Check by entering <code>node --version</code> in a terminal. <a href="https://nodejs.org/en/download/">Official Node.js downloads</a></li>
+        <li>On Windows, double-click <strong>START_LAB.cmd</strong> in the extracted folder. On Windows, macOS or Linux, you can open a terminal in that folder and use the command below.</li>
+        <li>Keep the launcher or terminal open. Open the address it displays and choose Start Here.</li>
+      </ol>
+      <pre><code>node scripts/serve.mjs</code></pre>
+      <p><a href="http://127.0.0.1:8000/">Open the lab at http://127.0.0.1:8000/</a></p>
+      <p>The server uses the computer’s loopback address. There is no package install. Press Ctrl+C in the terminal to stop it when finished.</p>
+    </section>
+    <section class="card stack">
+      <h2>If the portal does not open</h2>
+      <ul>
+        <li>A double-click on <code>index.html</code> displays launch help. Use the HTTP address above for the interactive course.</li>
+        <li>If port 8000 already belongs to another application, run <code>node scripts/serve.mjs 8080</code> and open the address displayed by the server.</li>
+        <li>Use the same hostname and port for each session. Export progress in Settings before switching addresses or browser profiles, then restore the backup at the new address.</li>
+        <li>For browser offline use, first launch the course over HTTP on the local server or from a hosted HTTPS address. Wait for Settings to confirm that the offline copy is ready. External references and live OneStream exercises require their own connections.</li>
+      </ul>
+    </section>
+    <section class="card stack">
+      <h2>Share a hosted copy</h2>
+      <p>Publish <code>index.html</code>, <code>sw.js</code>, and the <code>assets</code>, <code>content</code>, <code>guides</code>, <code>resources</code>, <code>src</code> and <code>styles</code> folders to a static HTTPS host. Preserve the folder layout. GitHub Pages can serve the publish folder with Jekyll disabled. Netlify can publish the same folder directly without a build command.</p>
+      <p>Use the published HTTPS address on the learner’s device. The loopback server serves the computer on which it runs.</p>
+    </section>
+    <nav class="toolbar" aria-label="Release guides">
+      <a class="button" href="./learner.html">Learner guide</a>
+      <a class="button" href="./instructor.html">Instructor guide</a>
+      <a class="button" href="./compatibility.html">Technical compatibility</a>
+    </nav>
+  </main>
+</body>
+</html>

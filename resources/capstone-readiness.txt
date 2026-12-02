@@ -1,0 +1,43 @@
+BISP Trainings | Nova Manufacturing
+Module 6 capstone readiness and reviewer handoff
+
+Prepared model
+[ ] Confirm versions, role, instructor and disposable training copy.
+[ ] Verify NovaUSA, ProductA, Sales and CCSales in FinancePlan.
+[ ] Confirm Budget, Forecast, monthly time profile and approved July Forms.
+[ ] Check D23's separate January Actual Import evidence. The clean batch
+    contains three rows: Units 1,050, UnitPrice 50.00, NetRevenue 52,500.00.
+[ ] Confirm the approved calculated output Origin and prepared July run.
+    Verify CV_NovaDrivers, CV_NovaStatements and CV_NovaVariance.
+
+Controlled July change
+FinancePlan / NovaUSA / NovaGroup / Budget / 2027M7 / Periodic / Local /
+Forms / Sales / ProductA / CCSales. Use None for the other tutorial dimensions.
+Record the baseline and use only UnitPrice 50.00 to 51.00 USD in the copy.
+Keep Units 1,200. Read Forecast at the same business scope and verified
+reporting Origin. Its July revenue is 62,400.00 USD.
+
+Reconciliation in USD               Baseline          Probe
+Revenue                             60,000.00      61,200.00
+Operating profit                   -18,200.00     -17,000.00
+Receivables                         30,000.00      30,600.00
+Operating cash flow                -21,000.00     -20,400.00
+Investing cash flow                -12,000.00     -12,000.00
+Ending cash                         67,000.00      67,600.00
+Assets                             123,800.00     125,000.00
+Liabilities plus equity            123,800.00     125,000.00
+Balance check                            0.00           0.00
+Forecast minus Budget                2,400.00       1,200.00
+Percentage using Budget as base         4.00%          1.96%
+
+Reviewer handoff
+[ ] Record the full scope, the approved write and before-and-after values.
+[ ] Reconcile cash and both sides of the balance sheet independently.
+[ ] Explain the signed difference and percentage with the stated comparator.
+[ ] Restore UnitPrice 50.00, run the approved calculation and confirm all
+    original readbacks. Record recovery evidence and discrepancies.
+[ ] Mark whether this was live, observed or rehearsed. The instructor
+    separately verifies live task outcomes and recovery.
+
+Use the capstone workspace for the six milestones, Day 30 review and the
+seven-category instructor rubric. Its suggested threshold is 80 out of 100.

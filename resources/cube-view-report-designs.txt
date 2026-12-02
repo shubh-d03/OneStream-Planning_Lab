@@ -1,0 +1,58 @@
+BISP Trainings | Nova Manufacturing
+Module 3 sample report and form designs
+
+Use these designs in the browser exercises or your instructor-approved
+NovaPlanning copy. Confirm the output Origin and relevant client controls
+before building. These are build recipes with expected results.
+
+1. CV_NovaMonthlyRevenue | Day 12 column calculation
+Group CVG_NovaTraining, report data modification disabled. FinancePlan,
+NovaUSA (effective parent NovaGroup), Actual, Periodic, Local (USD),
+Import, Flow None, Intercompany None, Sales, ProductA, CCSales, UD4–UD8 None.
+Account row NetRevenue: A#NetRevenue
+Columns Jan, Feb, Mar: T#2027M1, T#2027M2 and T#2027M3 respectively.
+Calculated Q1Total column member filter:
+GetDataCell(CVC(Jan) + CVC(Feb) + CVC(Mar)):Name(Q1 Total)
+Expected: 52,500.00 | 55,000.00 | 57,500.00 | 165,000.00 USD.
+Format amount cells N2, unscaled. Verify the read-only flag and each month.
+
+2. CV_NovaJulyExpenses | Day 12 row calculation
+Same group and read-only settings. FinancePlan, NovaUSA, Budget, Periodic,
+Local USD, Operations, product None, CCOperations. Verify the effective
+parent, output Origin and other coordinates against the prepared July view.
+July column: T#2027M7
+Named row filters: DeptOpex / A#DeptOpex, SalaryCost / A#SalaryCost,
+BenefitCost / A#BenefitCost.
+Calculated ExpenseTotal row member filter:
+GetDataCell(CVR(DeptOpex) + CVR(SalaryCost) + CVR(BenefitCost)):Name(Operating Expense Total)
+Expected positive magnitudes: 6,000.00 | 40,000.00 | 8,000.00.
+Expected total: 54,000.00 USD. Check the input rows before trusting the total.
+
+3. CV_NovaEntityRevenue | Day 15 member prompt
+Same group and read-only settings. FinancePlan, Budget, Periodic, Local,
+Sales, CCSales, Flow None, Intercompany None, UD4–UD8 None.
+Confirm one approved output read Origin for the three entity runs.
+NetRevenue account, July column T#2027M7, rows ProductA / ProductB / ProductC.
+P_NovaEntity is a Member List in the instructor-approved maintenance unit.
+Use the Entity dimension assigned to FinancePlan. Default NovaUSA.
+Filter: E#NovaUSA, E#NovaIndia, E#NovaEurope
+The documented custom-variable pattern gives |!P_NovaEntity!| for this name.
+Bind Entity in the Cube View POV using the syntax confirmed for your version.
+Use |CVCurrency| in a supported header and verify Entity and currency on run.
+NovaUSA    ProductA       60,000.00 USD
+NovaIndia  ProductB    1,845,000.00 INR
+NovaEurope ProductC       15,180.00 EUR
+Keep unseeded product rows as no data. Compare amounts within their currencies.
+
+4. Day 13 form binding and baseline
+Published through the Budget Forms child of WF_NovaUSA. Verify the template
+group FTG_NovaDrivers and Input Forms Profile FP_NovaDrivers. Verify effective
+planner and reviewer access in the open copy.
+CV_NovaDrivers → FT_NovaDrivers
+July 2027 Budget Periodic, local USD, Forms.
+Sales / ProductA / CCSales. Input Units = 1,200 and UnitPrice = 50.00.
+Protected NetRevenue = 60,000.00 USD at the approved output read Origin.
+CV_NovaExpenseInput → FT_NovaExpenseInput
+Same entity, month, scenario, view and input Origin.
+Operations / product None / CCOperations. DeptOpex = 6,000.00 USD.
+Keep the July copy available for Module 4 after recovery.

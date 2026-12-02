@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 272" role="img" aria-labelledby="title">
+  <title id="title">Annotated conceptual Cube View showing a point of view, row and monthly columns</title>
+  <rect width="640" height="272" rx="12" fill="#edf3ff"/>
+  <rect x="18" y="18" width="604" height="54" rx="8" fill="#dbe8ff" stroke="#9fb8e2"/>
+  <rect x="18" y="106" width="604" height="86" rx="8" fill="#fff" stroke="#9fb8e2"/>
+  <path d="M18 148h604m-446-42v86m114-86v86m108-86v86m108-86v86" stroke="#c6d6f1"/>
+  <rect x="290" y="148" width="108" height="44" fill="#dbe8ff" stroke="#2563eb" stroke-width="2"/>
+  <g fill="#35527d" font-family="system-ui" font-size="13" font-weight="650">
+    <text x="34" y="40">POINT OF VIEW</text><text x="34" y="95">ACCOUNT ROW</text><text x="190" y="95">MONTH COLUMNS</text>
+    <text x="37" y="132">Account</text><text x="209" y="132">Jan</text><text x="320" y="132">Feb</text><text x="431" y="132">Mar</text><text x="530" y="132">Q1 Total</text>
+  </g>
+  <g fill="#14253d" font-family="system-ui" font-size="16" font-weight="650">
+    <text x="34" y="60">NovaUSA · Actual · ProductA · Periodic · USD</text>
+    <text x="37" y="175">NetRevenue</text><text x="191" y="175">52,500.00</text><text x="303" y="175">55,000.00</text><text x="413" y="175">57,500.00</text><text x="519" y="175">165,000.00</text>
+    <text x="344" y="237" text-anchor="middle">One cell = row + column + shared POV</text>
+  </g>
+  <path d="M344 196v20m-6-6 6 6 6-6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+</svg>

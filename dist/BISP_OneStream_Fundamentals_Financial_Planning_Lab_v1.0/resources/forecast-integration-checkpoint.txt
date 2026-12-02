@@ -1,0 +1,68 @@
+BISP Trainings | Nova Manufacturing
+Module 5 forecast, integration and recovery checkpoint
+
+Before live work
+[ ] Record OneStream build, approved client, assigned role, training copy,
+    responsible instructor, effective input and reporting Origins.
+[ ] Confirm the Module 4 restore. Keep D22 and D23 in separate disposable
+    copies. Capture their complete affected populations and restore paths.
+[ ] Verify Q1 Actual read scenario, Forecast input from April, and Budget.
+
+Forecast and reporting controls
+NovaUSA ProductA, Periodic, local USD:
+Q1 Actual = 52,500 + 55,000 + 57,500 = 165,000.00.
+Q1 Budget = 180,000.00. Actual minus Budget = -15,000.00 (-8.33%).
+Apr–Dec Forecast = 561,600.00. Budget = 540,000.00. Difference = 21,600.00 (4.00%).
+Fixed 2027 latest estimate = 726,600.00. Budget = 720,000.00.
+Latest estimate minus Budget = 6,600.00 (0.92%).
+July revised Forecast price 53.00 yields 63,600.00 and raises the fixed-year
+total to 727,800.00. Restore July Forecast price 52.00, giving 62,400.00.
+Mar close 12-month forward plan = 748,800.00 (Apr 2027–Mar 2028), including
+illustrative 2028 projections. Raw Forecast has no Q1 inputs and Actual has
+no Apr–Dec. Use a dash for unavailable comparisons. With a zero comparator
+and both amounts present, report the money variance and leave percentage blank.
+For a forecast accuracy example, a hypothetical Q1 snapshot totals 171,000.00
+USD before the close, giving Actual minus snapshot of -6,000.00 (-3.51%).
+
+D22 scope and recovery
+[ ] DM_NovaPlanning / SEQ_NovaCopyBudget / STEP_NovaCopyApril has one step.
+[ ] Source Budget, destination Forecast, both FinancePlan / NovaUSA /
+    Apr 2027 / Periodic. Copy Forms only. Disable other copy options.
+[ ] Inspect the complete eligible populations. Only the two Forms cells
+    Units and UnitPrice at Sales / ProductA / CCSales are eligible in the
+    dedicated copy. Stop if any other eligible cell appears.
+[ ] Record the task ID, outcome, source and target readback. After initial
+    and any authorised repeat run, target is 1,200 and 50.00 USD. Restore
+    Forecast to 1,200 and 52.00 USD. Confirm Budget remains unchanged.
+
+D23 file layout and verification
+nova-actuals-q1.csv is the nine-row wide source extract for reconciliation.
+The two January batch files are headerless and designed for the configured
+comma-delimited DS_NovaActuals parser, subject to instructor confirmation.
+Position 1 Entity code (US01 → NovaUSA)
+Position 2 source period (2027-01 → 2027M1; check workflow month)
+Position 3 product (SKU-A → ProductA)
+Position 4 department (SLS → Sales)
+Position 5 cost center (CC-SLS → CCSales)
+Position 6 currency (USD; compare to local entity currency)
+Position 7 account code (UNIT → Units, PRICE → UnitPrice, REV → NetRevenue)
+Position 8 numeric amount (decimal point; no grouping)
+Use only the prevalidated clean file with the prepared Actual Import
+profile. Verify the parser, Transformation Rules, amount culture,
+Time/View behavior and replacement footprint with the instructor.
+The diagnostic SKU-X file is for staging only. Fix the source by selecting
+the approved file. Validate unique mapped rows and target intersections.
+Reopen the cube at January Actual Import and match 1,050 Units, 50.00 USD
+UnitPrice and 52,500.00 USD NetRevenue. Preserve the distinction between
+unit prices and additive amounts. Q1 by local currency is 165,000.00 USD,
+5,040,000.00 INR and 41,850.00 EUR. Do not add the three local currencies.
+
+D24 and Module 6 handoff
+[ ] In the separate July Budget copy, check 1,200 × 50.00 = 60,000.00.
+    Restore the approved baseline after any 1,240-unit probe.
+[ ] Confirm the saved CV_NovaVariance report is read-only, the period and
+    units are visible and no data remains distinct from zero. Preserve
+    the scenario and reporting scopes for the dashboard and retrieval labs.
+[ ] Retain exercise before-state, task logs, reconciliation and restored
+    readbacks. Learner checks are self-reported. Record actual OneStream
+    authorisation, execution and restoration separately.

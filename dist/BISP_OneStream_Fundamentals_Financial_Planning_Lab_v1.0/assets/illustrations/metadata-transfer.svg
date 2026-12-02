@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 222" role="img" aria-labelledby="title">
+  <title id="title">The metadata extract process begins and ends with the target checkpoint</title>
+  <rect width="660" height="222" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round">
+    <path d="M163 66h12m-4-4 4 4-4 4"/>
+    <path d="M325 66h12m-4-4 4 4-4 4"/>
+    <path d="M488 66h12m-4-4 4 4-4 4"/>
+    <path d="M572 100v26H330v16m-5-5 5 5 5-5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="17" y="35" width="145" height="63" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="89.5" y="57" font-size="13" font-weight="700" fill="#14253d">Checkpoint</text>
+    <text x="89.5" y="75" font-size="11" fill="#35527d">Record target</text>
+    <rect x="176" y="35" width="148" height="63" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="250" y="57" font-size="13" font-weight="700" fill="#14253d">Extract</text>
+    <text x="250" y="75" font-size="11" fill="#35527d">Approved source</text>
+    <rect x="338" y="35" width="149" height="63" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="412.5" y="57" font-size="13" font-weight="700" fill="#14253d">Validate</text>
+    <text x="412.5" y="75" font-size="11" fill="#35527d">Scope and build</text>
+    <rect x="501" y="35" width="142" height="63" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="572" y="57" font-size="13" font-weight="700" fill="#14253d">Load</text>
+    <text x="572" y="75" font-size="11" fill="#35527d">Disposable target</text>
+    <rect x="189" y="144" width="283" height="50" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="330.5" y="166" font-size="13" font-weight="700" fill="#14253d">Compare or recover</text>
+    <text x="330.5" y="184" font-size="11" fill="#35527d">Verify against the recorded before-state</text>
+  </g>
+</svg>

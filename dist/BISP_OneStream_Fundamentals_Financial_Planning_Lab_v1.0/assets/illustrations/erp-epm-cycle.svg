@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 252" role="img" aria-labelledby="title">
+  <title id="title">ERP records transactions and EPM plans and reviews performance</title>
+  <rect width="660" height="252" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M193 78h43m-6-6 6 6-6 6"/>
+    <path d="M417 78h43m-6-6 6 6-6 6"/>
+    <path d="M550 116v23H90v18m-6-6 6 6 6-6"/>
+    <path d="M165 193h11m-4-4 4 4-4 4M325 193h11m-4-4 4 4-4 4M485 193h11m-4-4 4 4-4 4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="18" y="45" width="173" height="67" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="104.5" y="68" font-size="15" font-weight="700" fill="#14253d">ERP</text>
+    <text x="104.5" y="88" font-size="13" fill="#35527d">Record invoices</text>
+    <text x="104.5" y="106" font-size="13" fill="#35527d">and shipments</text>
+    <rect x="241" y="45" width="174" height="67" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="328" y="68" font-size="15" font-weight="700" fill="#14253d">Actuals</text>
+    <text x="328" y="88" font-size="13" fill="#35527d">Provide recorded</text>
+    <text x="328" y="106" font-size="13" fill="#35527d">financial data</text>
+    <rect x="465" y="45" width="177" height="67" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="553.5" y="68" font-size="15" font-weight="700" fill="#14253d">EPM</text>
+    <text x="553.5" y="88" font-size="13" fill="#35527d">Plan and review</text>
+    <text x="553.5" y="106" font-size="13" fill="#35527d">performance</text>
+    <rect x="18" y="164" width="146" height="57" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="91" y="187" font-size="15" font-weight="700" fill="#14253d">Set assumptions</text>
+    <text x="91" y="207" font-size="13" fill="#35527d">Units and price</text>
+    <rect x="178" y="164" width="146" height="57" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="251" y="187" font-size="15" font-weight="700" fill="#14253d">Approve Budget</text>
+    <text x="251" y="207" font-size="13" fill="#35527d">Set the target</text>
+    <rect x="338" y="164" width="146" height="57" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="411" y="187" font-size="15" font-weight="700" fill="#14253d">Review Actuals</text>
+    <text x="411" y="207" font-size="13" fill="#35527d">Explain gaps</text>
+    <rect x="498" y="164" width="144" height="57" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="570" y="187" font-size="15" font-weight="700" fill="#14253d">Update Forecast</text>
+    <text x="570" y="207" font-size="13" fill="#35527d">Revise outlook</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+case,entity,product,period,driver,value,unit,note
+revenue-usa,NovaUSA,ProductA,FY2027,prior_month_units,1000,units,2026 Actual monthly volume
+revenue-usa,NovaUSA,ProductA,FY2027,volume_growth,20,percent,Applied once to each month
+revenue-usa,NovaUSA,ProductA,FY2027,unit_price,50.00,USD,Budget price
+revenue-india,NovaIndia,ProductB,FY2027,prior_month_units,400,units,2026 Actual monthly volume
+revenue-india,NovaIndia,ProductB,FY2027,volume_growth,12.50,percent,Applied once to each month
+revenue-india,NovaIndia,ProductB,FY2027,unit_price,4100.00,INR,Budget price
+revenue-europe,NovaEurope,ProductC,FY2027,prior_month_units,300,units,2026 Actual monthly volume
+revenue-europe,NovaEurope,ProductC,FY2027,volume_growth,10,percent,Applied once to each month
+revenue-europe,NovaEurope,ProductC,FY2027,unit_price,46.00,EUR,Budget price
+revenue-probe,NovaUSA,ProductA,2027M7,units,1240,units,Temporary scoped write and restore
+revenue-probe,NovaUSA,ProductA,2027M7,unit_price,50.00,USD,Keep the baseline price
+revenue-challenge,NovaUSA,ProductA,FY2027,volume_growth,25,percent,Uses the USA prior volume
+revenue-challenge,NovaUSA,ProductA,FY2027,unit_price,52.00,USD,After the volume-only comparison
+expenses,NovaUSA,None,2027M7,prior_fixed_cost,5000.00,USD,Separate teaching assumption for Operations
+expenses,NovaUSA,None,2027M7,fixed_cost_uplift,20,percent,One-time uplift
+expenses,NovaUSA,ProductA,2027M7,units,1200,units,Read from the Sales slice
+expenses,NovaUSA,ProductA,2027M7,unit_cost,20.00,USD,Operations production cost
+expense-challenge,NovaUSA,None,FY2027,fixed_cost_uplift,24,percent,Keeps the base fixed cost
+expense-challenge,NovaUSA,ProductA,FY2027,units,1300,units,Keeps the base unit cost
+workforce,NovaUSA,None,2027M7,opening_headcount,10,people,Operations
+workforce,NovaUSA,None,2027M8,hires,2,people,Effective August 1 in browser schedule
+workforce,NovaUSA,None,2027M10,departures,1,people,Effective October 1 in browser schedule
+workforce,NovaUSA,None,2027M7,annual_salary,48000.00,USD,Per employee
+workforce,NovaUSA,None,2027M7,benefit_rate,20,percent,Stored model ratio 0.20
+workforce-challenge,NovaUSA,None,2027M9,hires,2,people,Replace August hire with September 1
+equipment,NovaUSA,None,2027M7,capex,12000.00,USD,Production machine
+equipment,NovaUSA,None,2027M7,useful_life,60,months,July is first service month
+equipment,NovaUSA,None,2027M7,residual_value,0.00,USD,Straight-line model
+equipment-challenge,NovaUSA,None,2027M10,capex,12000.00,USD,Shift acquisition and service to October
+opening-balances,NovaUSA,None,2027M6,Cash,100000.00,USD,June close
+opening-balances,NovaUSA,None,2027M6,AR,25000.00,USD,June close
+opening-balances,NovaUSA,None,2027M6,Inventory,15000.00,USD,June close
+opening-balances,NovaUSA,None,2027M6,GrossPPE,0.00,USD,June close
+opening-balances,NovaUSA,None,2027M6,AccumDep,0.00,USD,Positive deduction from PP&E
+opening-balances,NovaUSA,None,2027M6,AP,10000.00,USD,June close
+opening-balances,NovaUSA,None,2027M6,Equity,130000.00,USD,June close
+working-capital,NovaUSA,None,2027M7,ar_days,15,days,Credit sales use revenue
+working-capital,NovaUSA,None,2027M7,ap_days,15,days,Credit purchases use COGS proxy
+working-capital,NovaUSA,None,2027M7,ending_inventory,15000.00,USD,Same as June
+working-capital,NovaUSA,None,2027M7,days_in_month,30,days,Fixed training month
+collection-challenge,NovaUSA,None,2027M7,ar_days,18,days,Other inputs stay at baseline

@@ -1,0 +1,40 @@
+BISP Trainings | Nova Manufacturing
+Day 27 OneStream Excel Add-In reference
+
+Prepare the approved Excel desktop and OneStream Add-In combination.
+Record platform, desktop, Excel bitness and Add-In versions, supported
+sign-in method, approved training connection and the assigned role.
+The instructor confirms the exact client prerequisites and ribbon labels.
+Keep connection addresses, credentials and tokens out of training notes.
+
+Read in a dedicated worksheet
+1. In Excel, use the OneStream ribbon and the approved Logon flow. Select
+   the NovaPlanning training application.
+2. Use Quick Views and Create Quick View. The documented axis pattern
+   places the Account member in A2 and the Time member in B1. Use
+   A#Units and T#2027M7. Name the Quick View QV_NovaBudget.
+3. Verify FinancePlan, NovaUSA, effective parent NovaGroup, Budget,
+   2027M7, Periodic, Local, Forms, Sales, ProductA and CCSales.
+   Flow, Intercompany and UD4–UD8 use None.
+4. Refresh the worksheet or the approved Quick View. Confirm 1,200 Units
+   and cross-check the same intersection in the OneStream form.
+
+Submit and restore only after instructor verification
+1. Verify the open training Forms channel and the exact writable cell.
+2. Verify the active worksheet has only the dedicated Quick View and no
+   unrelated changed values or other supported submission objects.
+3. Enter 1210 in the approved Units cell. Use the version-confirmed
+   Submit Sheet action. Read the outcome and refresh the worksheet.
+4. Open the same intersection in OnePlace Workflow and verify 1,210.
+   If the approved July processing runs, NetRevenue reads 60,500.00 USD.
+5. Restore 1,200 through the approved route. Reopen both readbacks.
+   After approved processing, verify NetRevenue 60,000.00 USD.
+   If a step fails, stop and have the instructor verify and restore.
+
+Official screenshot references
+The pictured worksheet in the chapter is conceptual. Find the official
+creation screenshot in the Quick Views article under Create Quick Views.
+https://documentation.onestream.com/9.0.4/Content/Design%20and%20Reference/Excel%20Add-In/Quick%20Views.html
+See the ribbon screenshot in the System Administration Guide and use
+the guide for the installed Add-In version.
+https://documentation.onestream.com/docs/Content/PDFs/System_Administration_Guide.pdf#page=104

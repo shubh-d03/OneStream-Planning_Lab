@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 168" role="img" aria-labelledby="title">
+  <title id="title">Application migration lifecycle</title>
+  <rect width="720" height="168" rx="12" fill="#edf3ff"/>
+  <path d="M230 84h19m-5-5 5 5-5 5 M466 84h19m-5-5 5 5-5 5" fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="20" y="26" width="208" height="116" rx="9" fill="#fff" stroke="#9fb8e2"/>
+    <text x="124" y="54" font-size="17" font-weight="700" fill="#14253d">Inventory</text>
+    <text x="124" y="81" font-size="14" fill="#35527d">Versions and dependencies</text>
+    <text x="124" y="101" font-size="14" fill="#35527d">Record backup scope</text>
+    <rect x="256" y="26" width="208" height="116" rx="9" fill="#fff" stroke="#9fb8e2"/>
+    <text x="360" y="54" font-size="17" font-weight="700" fill="#14253d">Extract</text>
+    <text x="360" y="81" font-size="14" fill="#35527d">Package definitions</text>
+    <text x="360" y="101" font-size="14" fill="#35527d">Inventory data and FX</text>
+    <rect x="492" y="26" width="208" height="116" rx="9" fill="#dce9ff" stroke="#9fb8e2"/>
+    <text x="596" y="54" font-size="17" font-weight="700" fill="#14253d">Test and verify</text>
+    <text x="596" y="81" font-size="14" fill="#35527d">Disposable target</text>
+    <text x="596" y="101" font-size="14" fill="#35527d">Review before release</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 168" role="img" aria-labelledby="title">
+  <title id="title">Choose matching values and interpret the signed variance</title>
+  <rect width="720" height="168" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round">
+    <path d="M230 82h19m-5-5 5 5-5 5 M466 82h19m-5-5 5 5-5 5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="20" y="32" width="208" height="100" rx="9" fill="#fff" stroke="#93b2df"/>
+    <text x="124" y="62" font-size="17" font-weight="700" fill="#14253d">Compare Q1</text>
+    <text x="124" y="90" font-size="14" fill="#35527d">Actual 165,000 USD</text>
+    <text x="124" y="111" font-size="14" font-weight="600" fill="#14253d">Budget 180,000 USD</text>
+    <rect x="256" y="32" width="208" height="100" rx="9" fill="#fff" stroke="#93b2df"/>
+    <text x="360" y="62" font-size="17" font-weight="700" fill="#14253d">Calculate</text>
+    <text x="360" y="90" font-size="14" fill="#35527d">−15,000 USD</text>
+    <text x="360" y="111" font-size="14" font-weight="600" fill="#14253d">−8.33%</text>
+    <rect x="492" y="32" width="208" height="100" rx="9" fill="#dce9ff" stroke="#93b2df"/>
+    <text x="596" y="62" font-size="17" font-weight="700" fill="#14253d">Interpret</text>
+    <text x="596" y="90" font-size="14" fill="#35527d">Revenue shortfall</text>
+    <text x="596" y="111" font-size="14" font-weight="600" fill="#14253d">Unfavourable</text>
+  </g>
+</svg>

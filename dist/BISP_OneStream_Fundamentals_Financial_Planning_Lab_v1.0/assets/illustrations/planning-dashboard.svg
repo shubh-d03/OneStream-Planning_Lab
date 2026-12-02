@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 168" role="img" aria-labelledby="title">
+  <title id="title">A dashboard selection sets the report context</title>
+  <rect width="720" height="168" rx="12" fill="#edf3ff"/>
+  <path d="M230 84h19m-5-5 5 5-5 5 M466 84h19m-5-5 5 5-5 5" fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="20" y="26" width="208" height="116" rx="9" fill="#fff" stroke="#9fb8e2"/>
+    <text x="124" y="54" font-size="17" font-weight="700" fill="#14253d">Entity selector</text>
+    <text x="124" y="81" font-size="14" fill="#35527d">Choose NovaUSA</text>
+    <text x="124" y="101" font-size="14" fill="#35527d">Approved entities</text>
+    <rect x="256" y="26" width="208" height="116" rx="9" fill="#fff" stroke="#9fb8e2"/>
+    <text x="360" y="54" font-size="17" font-weight="700" fill="#14253d">Parameter</text>
+    <text x="360" y="81" font-size="14" fill="#35527d">P_NovaEntity</text>
+    <text x="360" y="101" font-size="14" fill="#35527d">Pass the selection</text>
+    <rect x="492" y="26" width="208" height="116" rx="9" fill="#dce9ff" stroke="#9fb8e2"/>
+    <text x="596" y="54" font-size="17" font-weight="700" fill="#14253d">Cube View</text>
+    <text x="596" y="81" font-size="14" fill="#35527d">CV_NovaVariance</text>
+    <text x="596" y="101" font-size="14" fill="#35527d">Verify the heading</text>
+  </g>
+</svg>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instructor guide | BISP Trainings OneStream lab</title>
+  <link rel="icon" href="../assets/brand/bisp-logo.png" type="image/png">
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <main class="page guide stack">
+    <header class="page-title stack">
+      <div class="guide-brand"><span class="logo-frame"><img src="../assets/brand/bisp-logo.png" width="1057" height="531" alt=""></span><p class="eyebrow">BISP Trainings · v1.0</p></div>
+      <h1>Instructor guide</h1>
+      <p>Prepare the Nova Manufacturing sandbox, run the 30 sessions and assess implementation evidence.</p>
+    </header>
+    <section class="card stack">
+      <h2>Prepare the environment before class</h2>
+      <ol>
+        <li>Confirm the exact OneStream platform build and approved client. Use role-matched accounts to rehearse steps, menus and statuses. Confirm a compatible Excel desktop and OneStream Add-In for Day 27. Record the result in <a href="../index.html#/start">Start Here</a> through <code>content/course-settings.js</code> before distributing an environment-specific copy. See <a href="./compatibility.html">Technical compatibility</a> for the fields.</li>
+        <li>Use a disposable NovaPlanning application for writes. Assign read-only access for inspections, scoped metadata and authoring rights where required, a planner for approved Forms input, a reviewer for the assigned workflow and certification, and a separate authorised instructor for loads, recovery and administration.</li>
+        <li>Verify FinancePlan and its effective assignments by scenario. Check NovaEntity, NovaScenario, NovaAccount, NovaFlow, NovaDepartment, NovaProduct and NovaCostCenter. Confirm NovaUSA, NovaIndia and NovaEurope, the Actual, Budget and Forecast members, and the calendar and local currencies. Use UD1 for Department, UD2 for Product, UD3 for Cost Center and None for UD4–UD8 in this model.</li>
+        <li>Seed the three canonical product and entity slices. Prepare the 2026 baseline and January–March 2027 Actuals, the 2027 Budget and the April–December Forecast. Actuals use Import and manual planning input uses Forms. Confirm effective Origin, View, parent, Consolidation and currency for each readback.</li>
+        <li>Prepare the Cube View group, report designs and form bindings. Match each live Workflow profile, scenario, month and authorisation to the exercise, and keep the versions and planned training scope available to learners before class.</li>
+        <li>Keep recoverable, separate copies for the metadata import, workflow certification, twelve-month form test, April Forecast copy, January Actual Import and July Budget probe. Rehearse restore and independent readback. Switch the learner to browser rehearsal if the write scope, tools or recovery are unclear.</li>
+      </ol>
+    </section>
+    <section class="card stack">
+      <h2>Deliver the daily sessions</h2>
+      <p>Use the timing listed in each chapter’s session plan. A common one-hour pattern is 5 minutes for objectives, 10 for concepts, 5 for the demonstration, 25 for guided work, 10 for independent practice and 5 for the knowledge check. Later module reviews share recap time. Reserve 40 minutes on Day 29 for the integrated case and 15 minutes on Day 30 for review and discussion. Provision roles, restore points and named forms before the lesson.</p>
+      <h3>Module 1 · Fundamentals and metadata</h3>
+      <ol>
+        <li><a href="../index.html#/chapter/d01">EPM and financial planning</a>. Classify Actual, Budget and Forecast and trace July revenue.</li>
+        <li><a href="../index.html#/chapter/d02">Application navigation</a>. Use the prepared workspace and follow a report selection.</li>
+        <li><a href="../index.html#/chapter/d03">Application architecture</a>. Inspect FinancePlan and compare cell intersections and processing units.</li>
+        <li><a href="../index.html#/chapter/d04">Dimensions</a>. Verify the training cost-centre member and its parent, then restore the description.</li>
+        <li><a href="../index.html#/chapter/d05">Metadata hierarchies</a>. Compare primary and alternate relationships and rehearse their recovery.</li>
+      </ol>
+      <p>Handoff to Day 6. Verify the member names and both relationship lists, a restorable checkpoint and the native extract. <a href="../resources/metadata-recovery-checkpoint.txt">Metadata recovery checkpoint</a></p>
+      <h3>Module 2 · Application and planning configuration</h3>
+      <ol start="6">
+        <li><a href="../index.html#/chapter/d06">Bulk metadata</a>. Use separate version-matched source and target copies and approve the one-description diff.</li>
+        <li><a href="../index.html#/chapter/d07">Scenarios</a>. Confirm scenario types, monthly Workflows and the April Forecast boundary.</li>
+        <li><a href="../index.html#/chapter/d08">Planning cube</a>. Check dimension assignments and member properties. Use the browser extension example.</li>
+        <li><a href="../index.html#/chapter/d09">Workflow profiles</a>. Confirm the Forms child, form binding and review assignment.</li>
+        <li><a href="../index.html#/chapter/d10">Workflow certification</a>. Verify the approved save, readback, review, certification and recovery.</li>
+      </ol>
+      <p>Handoff to Day 11. Keep seeded data and an open authoring copy. Record the original Workflow state. <a href="../resources/planning-recovery-checkpoint.txt">Workflow recovery checkpoint</a></p>
+      <h3>Module 3 · Cube Views and planning forms</h3>
+      <ol start="11">
+        <li><a href="../index.html#/chapter/d11">Cube View filters and POV</a>. Preview members and compare Actual and Budget at the same grain.</li>
+        <li><a href="../index.html#/chapter/d12">Build Cube Views</a>. Prepare CVG_NovaTraining and read-only report checkpoints for Q1 revenue and July expense.</li>
+        <li><a href="../index.html#/chapter/d13">Planning forms</a>. Verify writable driver and expense cells and protected calculated output.</li>
+        <li><a href="../index.html#/chapter/d14">Spreading and adjustment</a>. Use the separate twelve-month scope. Verify Fill or approve monthly entry.</li>
+        <li><a href="../index.html#/chapter/d15">Parameters</a>. Check P_NovaEntity resolution, read permissions and local currency in the three entity contexts.</li>
+      </ol>
+      <p>Handoff to Day 16. Confirm that the July Budget Forms copy is open, verify bind and read Origins, and restore baseline values. <a href="../resources/forms-recovery-checkpoint.txt">Forms recovery checkpoint</a></p>
+      <h3>Module 4 · Financial planning and budgeting</h3>
+      <ol start="16">
+        <li><a href="../index.html#/chapter/d16">Revenue</a>. Supply CV_NovaDrivers. Check the approved Units and UnitPrice calculation and readback.</li>
+        <li><a href="../index.html#/chapter/d17">Expenses</a>. Prepare the departmental form. Compare operating expense with the distinct production cost slice.</li>
+        <li><a href="../index.html#/chapter/d18">Workforce</a>. Prepare headcount, salary and benefits inputs and check the timing of hiring and departures.</li>
+        <li><a href="../index.html#/chapter/d19">Capital expenditure</a>. Prepare the asset form and approved service-period and depreciation schedule.</li>
+        <li><a href="../index.html#/chapter/d20">Balance sheet and cash flow</a>. Provide June opening balances and a July working-capital form and statement view. Reconcile both sides of the balance sheet.</li>
+      </ol>
+      <p>Handoff to Day 21. Record the verified calculation path and July baseline without changing the closed Actuals. <a href="../resources/financial-planning-checkpoint.txt">Financial planning checkpoint</a></p>
+      <h3>Module 5 · Forecasting, integration and calculations</h3>
+      <ol start="21">
+        <li><a href="../index.html#/chapter/d21">Rolling forecast</a>. Reconcile cutover and horizon, then revise and restore the scoped July Forecast assumption.</li>
+        <li><a href="../index.html#/chapter/d22">Data Management</a>. Record complete April Forms populations and inspect task logs and restore evidence.</li>
+        <li><a href="../index.html#/chapter/d23">Data integration</a>. Use the separate diagnostic staging copy and confirmed clean parser, mapping and replacement footprint.</li>
+        <li><a href="../index.html#/chapter/d24">Rules and formulas</a>. Prepare the stored result and read-only Cube View check. Verify seeded and unavailable input cases.</li>
+        <li><a href="../index.html#/chapter/d25">Variance</a>. Compare equivalent scope, currency and periods. Explain unavailable comparisons and zero denominators.</li>
+      </ol>
+      <p>Handoff to Day 26. Retain January Stage and cube readbacks, restored Forecast and comparable report outputs. <a href="../resources/forecast-integration-checkpoint.txt">Forecast and integration checkpoint</a></p>
+      <h3>Module 6 · Reporting, administration and implementation</h3>
+      <ol start="26">
+        <li><a href="../index.html#/chapter/d26">Dashboards</a>. Attach the approved report and verify the parameter and refresh for two entities.</li>
+        <li><a href="../index.html#/chapter/d27">Excel Add-In</a>. Independently verify retrieval, the approved one-cell submission and restoration.</li>
+        <li><a href="../index.html#/chapter/d28">Security, currency and migration</a>. Keep the activity read-only or instructor-operated. Use the fixed training rates and check exclusions from the structure extract.</li>
+        <li><a href="../index.html#/chapter/d29">Integrated planning case</a>. Reuse the January evidence and run the scoped July Budget price change and restore.</li>
+        <li><a href="../index.html#/chapter/d30">Troubleshooting and final assessment</a>. Diagnose the first failed check, validate recovery and review the capstone submission.</li>
+      </ol>
+      <p>Keep the January Import, July Budget probe and Forecast comparison evidence separate. <a href="../resources/capstone-readiness.txt">Capstone readiness and reviewer handoff</a></p>
+    </section>
+    <section class="card stack">
+      <h2>Use the expected results to review evidence</h2>
+      <div class="table-wrap" role="region" aria-label="Financial checkpoints" tabindex="0">
+        <table>
+          <caption>Selected Nova checkpoints in USD</caption>
+          <thead><tr><th scope="col">Scope</th><th scope="col">Expected readback</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">NovaUSA January Actual Import</th><td>1,050 units at 50.00 gives 52,500.00 revenue.</td></tr>
+            <tr><th scope="row">NovaUSA Q1 comparison</th><td>165,000.00 Actual and 180,000.00 Budget. Variance −15,000.00 or −8.33%.</td></tr>
+            <tr><th scope="row">NovaUSA March-close 2027 outlook</th><td>165,000.00 Actual + 561,600.00 Forecast = 726,600.00.</td></tr>
+            <tr><th scope="row">NovaUSA July Budget baseline</th><td>60,000.00 revenue, −18,200.00 EBIT, 67,000.00 closing cash, and 123,800.00 on each side of the balance sheet.</td></tr>
+            <tr><th scope="row">NovaUSA July Budget price probe</th><td>At 51.00 per unit, 61,200.00 revenue, −17,000.00 EBIT, 67,600.00 closing cash, and 125,000.00 on each side. Forecast minus revised Budget is +1,200.00 or +1.96%.</td></tr>
+            <tr><th scope="row">July Budget at fixed classroom rates</th><td>Combined USD revenue after translation is 98,838.00. Use each entity’s local amount and the USD-per-local-unit quote.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Use the <a href="../resources/nova-planning-expected.csv" download>planning results CSV</a>, <a href="../resources/nova-capstone-expected.csv" download>capstone checkpoints CSV</a> and <a href="../resources/nova-planning-workbook.xlsx" download>training workbook</a> for the detailed results. Confirm the same period, currency, View and Origin before scoring a readback.</p>
+    </section>
+    <section class="card stack">
+      <h2>Assess the learner’s work</h2>
+      <p>Review five knowledge-check questions per chapter and the six module evidence checklists. The chapter scores support feedback and retry. Confirm whether the learner performed, observed or rehearsed each practical step. Record the Day 30 assessment and browser capstone check independently from the instructor’s review of implementation.</p>
+      <div class="table-wrap" role="region" aria-label="Capstone rubric" tabindex="0">
+        <table>
+          <caption>Capstone instructor rubric</caption>
+          <thead><tr><th scope="col">Category</th><th scope="col">Maximum</th><th scope="col">Evidence for full credit</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Requirements and solution</th><td>10</td><td>Trace Nova’s objectives to application scope, drivers and architecture.</td></tr>
+            <tr><th scope="row">Metadata and configuration</th><td>15</td><td>Verify assigned dimensions, cube, scenarios, workflow and permissions.</td></tr>
+            <tr><th scope="row">Cube Views and forms</th><td>15</td><td>Prove report choices, effective form binding and input eligibility.</td></tr>
+            <tr><th scope="row">Financial planning models</th><td>25</td><td>Reconcile driver schedules, the July price change, cash and the full balance sheet.</td></tr>
+            <tr><th scope="row">Integration and forecasting</th><td>15</td><td>Reconcile the January load, justify cutover and validate restored Forecast.</td></tr>
+            <tr><th scope="row">Reporting and analysis</th><td>10</td><td>Produce a comparable report and interpret the variance and selected context.</td></tr>
+            <tr><th scope="row">Validation, troubleshooting and handover</th><td>10</td><td>Document diagnosis, independent readback, recovery and the handover.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Award whole points, with zero for absent evidence and partial credit for incomplete evidence. The suggested threshold is 80 out of 100. The printed summary is a BISP Trainings learning record. OneStream certification is issued separately.</p>
+    </section>
+    <section class="card stack">
+      <h2>Troubleshoot and verify the installed release</h2>
+      <p>Identify the first mismatch. Check assigned members and access, full POV, source-to-target mapping and Stage, then reconcile the cube, calculation run and report. Stop scoped edits if a before-state or restore is missing. Keep the task ID and appropriate redacted evidence in instructor records.</p>
+      <p>Verify menu and status labels, native metadata format, month and input eligibility, parser and clearing scope, formulas and effective output Origin, dashboard refresh, Excel submission, currency and release-specific recovery before live teaching. Use the browser rehearsal and conceptual diagrams when the checks are pending.</p>
+      <p><a href="../index.html#/troubleshooting">Open troubleshooting</a> · <a href="./compatibility.html">Review technical compatibility</a> · <a href="../resources/technical-reference.txt">Open the technical quick reference</a></p>
+    </section>
+    <nav class="toolbar" aria-label="Release guides">
+      <a class="button primary" href="../index.html#/capstone">Open the capstone</a>
+      <a class="button" href="./launch.html">Installation and launch</a>
+      <a class="button" href="./learner.html">Learner guide</a>
+    </nav>
+  </main>
+</body>
+</html>

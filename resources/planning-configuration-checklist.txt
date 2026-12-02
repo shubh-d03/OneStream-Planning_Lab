@@ -1,0 +1,45 @@
+BISP TRAININGS
+Module 2 · Planning configuration and Module 3 handoff
+
+Instructor, date, confirmed OneStream build/client:
+Disposable training copy label and approved version-matched baseline:
+Live verification evidence or browser rehearsal evidence:
+
+DAY 6 · METADATA
+[ ] Confirm separate source and target copies and the tested target recovery.
+[ ] Validate only the CCTrainingReview description update in NovaCostCenter.
+[ ] Verify AllCostCenters remains the parent and compare the restored target.
+
+DAY 7 · SCENARIOS
+[ ] Record effective Budget and Forecast Scenario Types and workflow settings.
+[ ] Verify monthly Periodic comparison, July values and the Forecast boundary.
+[ ] Confirm approved write scopes separately from scenario visibility.
+
+DAY 8 · CUBE
+[ ] Verify FinancePlan Default Entity and Scenario assignments.
+[ ] Compare effective Account, Flow, UD1–UD3 and unused UD4–UD8 selections.
+[ ] Verify USD default reporting currency, local entity settings and approved
+    workflow, calculation and reporting bindings.
+[ ] Compare Units, UnitPrice and NetRevenue properties and restore any
+    approved documentation-only edit.
+
+DAY 9 · WORKFLOW
+[ ] Verify FinancePlan root and regional entity assignments.
+[ ] Verify WF_NovaUSA, Budget Forms child and Form Input workflow.
+[ ] Verify FP_NovaDrivers contains FT_NovaDrivers backed by CV_NovaDrivers.
+[ ] Confirm WF_NovaCorporate review dependency and separate assigned roles.
+
+DAY 10 · SUBMISSION AND REVIEW
+[ ] Confirm open approved July 2027 Budget practice unit and checkpoint.
+[ ] Reconcile 1,250 saved units and 62,500.00 USD processed revenue.
+[ ] Record Forms completion, reviewer evidence and observed lock state.
+[ ] Instructor restores or replaces the practice copy and verifies
+    1,200 units and 60,000.00 USD.
+
+MODULE 3 RELEASE
+[ ] Provide a separate open authoring copy and scope for Days 11–15.
+[ ] Confirm the assigned Cube View group and authoring/read permissions.
+[ ] Verify the seeded January–March Actual revenue in the approved read
+    view: 52,500.00, 55,000.00 and 57,500.00 USD. Q1 total 165,000.00 USD.
+[ ] Verify authorised form scope against the checklist and document which
+    tasks or client controls still need instructor confirmation.

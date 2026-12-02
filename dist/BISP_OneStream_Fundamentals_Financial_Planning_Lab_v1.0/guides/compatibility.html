@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technical compatibility | BISP Trainings OneStream lab</title>
+  <link rel="icon" href="../assets/brand/bisp-logo.png" type="image/png">
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <main class="page guide stack">
+    <header class="page-title stack">
+      <div class="guide-brand"><span class="logo-frame"><img src="../assets/brand/bisp-logo.png" width="1057" height="531" alt=""></span><p class="eyebrow">BISP Trainings · v1.0</p></div>
+      <h1>Technical compatibility</h1>
+      <p>OneStream Fundamentals &amp; Financial Planning Lab</p>
+    </header>
+    <section class="card stack">
+      <h2>Portal launch and learner data</h2>
+      <p>The portal requires a modern browser with JavaScript, ES modules and browser storage enabled. Use the supplied Node.js loopback server or a static HTTPS host. A secure browser context enables service-worker caching after the first launch and normally enables clipboard controls. If copying is blocked, select and copy the displayed text.</p>
+      <p>Progress transfer uses schema version 1 and course ID <code>bisp-onestream-foundations</code>. Learner data is stored in the browser for the current protocol, hostname and port. The portal sends no learner data to a service. Teams hosting multiple course copies on the same origin should treat progress as shared for this course ID.</p>
+    </section>
+    <section class="card stack">
+      <h2>Record the approved OneStream environment</h2>
+      <p>The main documentation baseline is OneStream 9.4.1. Individual lessons link other vendor editions where useful. The portal version and documentation baseline do not describe an installed sandbox. These fields default to awaiting instructor confirmation. Update <code>content/course-settings.js</code> in the maintained source before packaging an environment-specific copy.</p>
+      <dl class="definition-list">
+        <dt><code>platformVersion</code></dt><dd>Exact OneStream platform build tested for the approved exercise scope.</dd>
+        <dt><code>client</code></dt><dd>Verified authoring or read-only client and its version if different.</dd>
+        <dt><code>sandboxLabel</code></dt><dd>Non-sensitive training label for the prepared Nova copy.</dd>
+        <dt><code>addInVersion</code></dt><dd>Verified OneStream Add-In version for the assigned Excel environment.</dd>
+        <dt><code>verifiedOn</code></dt><dd>Date the instructor verified the build, roles, navigation, exercises and recovery.</dd>
+        <dt><code>referenceEdition</code></dt><dd>Documentation edition used for the course baseline.</dd>
+      </dl>
+      <p>Keep tenant endpoints, credentials and real learner data out of the bundle. When updating a hosted release, use a new service-worker cache version and verify that returning browsers receive it.</p>
+    </section>
+    <section class="card stack">
+      <h2>Verify before live exercises</h2>
+      <ul>
+        <li><strong>D04–D10.</strong> Check the disposable member and hierarchy, version-matched metadata extract and restore, effective cube assignments, scenario types, form profile binding, permitted certification and recovery.</li>
+        <li><strong>D11–D20.</strong> Check version-specific designer controls, filters, write scope, Fill or authorised monthly input, parameter resolution and approved calculations. Verify readbacks at the effective output Origin.</li>
+        <li><strong>D21–D25.</strong> Confirm scope and restoration for the Copy Data task, validate the January parser and replacement footprint, and confirm calculated and missing results at the intended intersections.</li>
+        <li><strong>D26–D30.</strong> Test dashboard refresh, installed Add-In retrieval and submission, role boundaries, translated readbacks and any instructor-operated extract. Verify the capstone calculation and restore using independent evidence.</li>
+      </ul>
+      <p>Course diagrams are conceptual. Approved screenshots from the live Nova application are pending. Some version-specific OneStream links can require vendor access. Learners can use the bundled explanations and job aids while access is pending.</p>
+      <p><a href="../resources/technical-reference.txt">Open the bundled technical reference</a> · <a href="../resources/member-filter-reference.txt">Member-filter reference</a> · <a href="../resources/excel-add-in-reference.txt">Excel Add-In reference</a></p>
+    </section>
+    <nav class="toolbar" aria-label="Release guides">
+      <a class="button primary" href="../index.html#/start">Open Start Here</a>
+      <a class="button" href="./launch.html">Installation and launch</a>
+      <a class="button" href="./instructor.html">Instructor guide</a>
+    </nav>
+  </main>
+</body>
+</html>

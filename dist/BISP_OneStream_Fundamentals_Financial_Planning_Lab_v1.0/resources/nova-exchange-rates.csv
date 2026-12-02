@@ -1,0 +1,4 @@
+local_currency,reporting_currency,usd_per_local_unit,use_case
+USD,USD,1.000,July Budget illustration
+INR,USD,0.012,July Budget illustration
+EUR,USD,1.100,July Budget illustration

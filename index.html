@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The BISP Trainings OneStream Fundamentals &amp; Financial Planning Lab.">
+  <meta name="theme-color" content="#14253d">
+  <title>OneStream Fundamentals &amp; Financial Planning Lab</title>
+  <link rel="icon" href="./assets/brand/bisp-logo.png" type="image/png">
+  <link rel="stylesheet" href="./styles/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"></div>
+  <noscript><p class="launch-message">Enable JavaScript to use this interactive learning lab.</p></noscript>
+  <main id="launch-message" class="launch-message stack" hidden>
+    <h1>Launch the OneStream lab</h1>
+    <p>Use the local launcher or open the hosted HTTPS address to start the interactive lab.</p>
+    <p><a href="./guides/launch.html">Read the installation and launch guide</a></p>
+  </main>
+  <script type="module">
+    if (location.protocol === 'file:') {
+      document.querySelector('.skip-link').hidden = true;
+      document.getElementById('launch-message').hidden = false;
+    } else {
+      await import('./src/app.js');
+    }
+  </script>
+</body>
+</html>

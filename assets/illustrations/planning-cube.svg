@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 243" role="img" aria-labelledby="title">
+  <title id="title">FinancePlan links dimensions, member behaviour and planning work</title>
+  <rect width="660" height="243" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round">
+    <path d="M330 82v24H119v23m-4-4 4 4 4-4"/>
+    <path d="M330 106v23m-4-4 4 4 4-4"/>
+    <path d="M330 106h211v23m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="196" y="29" width="268" height="51" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="330" y="51" font-size="13" font-weight="700" fill="#14253d">FinancePlan</text>
+    <text x="330" y="69" font-size="11" fill="#35527d">Effective cube settings</text>
+    <rect x="21" y="130" width="197" height="79" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="119.5" y="152" font-size="13" font-weight="700" fill="#14253d">Default assignments</text>
+    <text x="119.5" y="170" font-size="11" fill="#35527d">NovaEntity and</text>
+    <text x="119.5" y="188" font-size="11" fill="#35527d">NovaScenario</text>
+    <rect x="232" y="130" width="197" height="79" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="330.5" y="152" font-size="13" font-weight="700" fill="#14253d">Shared plan dimensions</text>
+    <text x="330.5" y="170" font-size="11" fill="#35527d">Account, Flow and</text>
+    <text x="330.5" y="188" font-size="11" fill="#35527d">Department, Product, Cost Center</text>
+    <rect x="444" y="130" width="194" height="79" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="541" y="152" font-size="13" font-weight="700" fill="#14253d">Planning bindings</text>
+    <text x="541" y="170" font-size="11" fill="#35527d">Workflow, calculation</text>
+    <text x="541" y="188" font-size="11" fill="#35527d">and reporting</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 255" role="img" aria-labelledby="title">
+  <title id="title">ProductA and ProductC appear under both reporting parents</title>
+  <rect width="660" height="255" rx="12" fill="#edf3ff"/>
+  <g fill="none" stroke="#3f6ab1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M167 96v22H114v55"/>
+    <path d="M167 118h164v55"/>
+    <path d="M167 118h379v55"/>
+    <path d="M493 96v51H114v26"/>
+    <path d="M493 147h53v26"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="22" y="35" width="290" height="60" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="167" y="58" font-size="15" font-weight="700" fill="#14253d">AllProducts</text>
+    <text x="167" y="78" font-size="13" fill="#35527d">Primary rollup</text>
+    <rect x="348" y="35" width="290" height="60" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="493" y="58" font-size="15" font-weight="700" fill="#14253d">FocusProducts</text>
+    <text x="493" y="78" font-size="13" fill="#35527d">Alternate rollup</text>
+    <rect x="41" y="176" width="145" height="56" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="113.5" y="199" font-size="15" font-weight="700" fill="#14253d">ProductA</text>
+    <text x="113.5" y="219" font-size="13" fill="#35527d">Shared</text>
+    <rect x="258" y="176" width="145" height="56" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="330.5" y="199" font-size="15" font-weight="700" fill="#14253d">ProductB</text>
+    <text x="330.5" y="219" font-size="13" fill="#35527d">Primary</text>
+    <rect x="473" y="176" width="145" height="56" rx="8" fill="#fff" stroke="#9fb8e2"/>
+    <text x="545.5" y="199" font-size="15" font-weight="700" fill="#14253d">ProductC</text>
+    <text x="545.5" y="219" font-size="13" fill="#35527d">Shared</text>
+  </g>
+</svg>

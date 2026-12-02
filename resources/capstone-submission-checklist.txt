@@ -1,0 +1,53 @@
+BISP Trainings
+Nova Manufacturing Group — Annual Budget and Rolling Forecast Implementation
+Learner submission checklist
+
+Evidence mode: Live training sandbox / Observed / Browser rehearsal
+Learner or reference: __________________   Reviewer: __________________
+Approved training build / evidence reference: __________________________
+
+1. Requirements and solution design
+[ ] Identify the client’s monthly planning and review needs.
+[ ] Map an entity, scenario, account, period and product/department/cost center.
+[ ] Explain how data collection, calculation and reporting connect.
+
+2. Metadata and application configuration
+[ ] Check required members, effective assignments and FinancePlan readiness.
+[ ] Record Budget, Forecast and Actual coverage and both workflow scopes.
+[ ] Confirm the approved role, calculation path and recovery method.
+
+3. Planning forms and financial models
+[ ] Verify the approved Forms bindings and baseline assumptions.
+[ ] Reuse the revenue, expense, workforce, capex and working-capital plans.
+[ ] Record the July Budget 50.00 → 51.00 UnitPrice probe or rehearsal.
+[ ] Reconcile the revised revenue, cash and complete balance sheet.
+
+4. Integration and forecasting
+[ ] Check the three January Actual rows, mappings and matching cube readback.
+[ ] Explain the March cutover and distinguish fixed-year and rolling periods.
+[ ] Record the separate Day 21 July Forecast price revision and restore.
+
+5. Reporting and review
+[ ] Provide the reporting scope, meaningful variances and dashboard readback.
+[ ] Provide Excel Quick View evidence when available or explain applicability.
+
+6. Validation and handover
+[ ] Confirm workflow status and the verified recovery readbacks.
+[ ] Diagnose one representative issue and record the verified next action.
+[ ] Complete the Day 30 assessment. Record findings, limitations and handover.
+[ ] Print the submission summary or export the local learner record.
+
+Instructor assessment maxima
+Business requirements and solution understanding                     10
+Metadata and application configuration                               15
+Cube Views and planning forms                                        15
+Financial planning models                                            25
+Data integration and forecasting                                     15
+Reporting and analysis                                               10
+Validation, troubleshooting and handover                             10
+Total                                                               100
+Suggested threshold                                                  80
+
+Record scope, evidence mode and instructor review separately. Browser
+answers and checked tasks are learner records. Live execution and recovery
+require independent instructor verification.

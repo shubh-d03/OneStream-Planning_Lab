@@ -1,0 +1,44 @@
+BISP TRAININGS
+Module 2 · Recovery checkpoint and Module 3 release
+
+RECORD BEFORE A CHANGE
+Date / instructor / confirmed build and client:
+Target disposable copy / owner / build:
+Approved dimensions, properties, workflow and data intersections:
+Recovery copy or scoped extract / provenance / approved storage:
+Evidence that the restore was tested:
+
+METADATA AND CONFIGURATION
+For Day 6, record the source and target builds and scoped extract ID.
+Compare CCTrainingReview description and parent before and after. A failed
+load may have applied some changes. Pause, inspect the actual target and
+have the instructor restore or reset it before retrying. Verify that
+Training review is again the description and AllCostCenters is the parent.
+For Day 8, retain the opening FinancePlan description and verify that
+the assignments, currency and report still match after recovery.
+For Day 9, record the exact Forms child, scenario type, workflow name,
+forms profile and review dependency before authorised configuration.
+
+DATA AND WORKFLOW
+Opening scope: FinancePlan / WF_NovaUSA / NovaUSA / Budget / 2027M7 /
+Local / Periodic / Forms / Units / Sales / ProductA / CCSales.
+Opening input: 1,200 units. Opening revenue checkpoint: 60,000.00 USD.
+Practice input: 1,250 units. Processed revenue checkpoint: 62,500.00 USD.
+Read output using the instructor-approved report origin.
+Planner Forms evidence / reviewer certification evidence:
+Observed status and lock scope before and after:
+
+RECOVER AND COMPARE
+Pause on any unexpected property, cell, review scope or lock.
+The instructor owns the tested recovery or disposable-copy replacement.
+Record existing states before any action. Reverting a form or workflow
+may affect data. Verify the specific operation and the affected scope
+with the instructor. Compare the recovered cell and report against
+1,200 and 60,000.00 USD and record the restored status.
+
+MODULE 3 HANDOFF
+Certified practice scope retained or safely reset:
+Separate open authoring copy and approved writer role:
+Assigned Cube View group and seeded Q1 Actual read reference verified:
+Data and access gaps:
+Instructor approval or rehearsal-only status:
